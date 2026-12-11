@@ -1,0 +1,5 @@
+﻿risk_category,customer_count,total_ar,overdue_ar,overdue_90_plus,average_risk_score,customer_percentage,ar_percentage
+Low Risk,22,683300.89,125270.00,81967.14,9.32,7.33,9.11
+Medium Risk,31,746614.27,306982.66,217271.79,35.97,10.33,9.96
+High Risk,78,2940154.83,1683541.44,930701.81,60.38,26.00,39.22
+Critical Risk,169,3126497.02,2798233.04,2508973.09,82.04,56.33,41.71

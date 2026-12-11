@@ -1,0 +1,5 @@
+﻿collection_priority,customer_count,total_ar,overdue_ar,overdue_90_plus,customer_percentage,overdue_percentage
+P1 - Immediate Action,40,583512.59,546521.66,446820.58,13.61,11.12
+P2 - High Priority,208,5684630.04,3976877.69,3034479.19,70.75,80.93
+P3 - Follow-up Required,18,419362.31,132908.28,91597.08,6.12,2.70
+P4 - Standard Monitoring,28,768771.79,257719.51,166016.98,9.52,5.24

@@ -1,0 +1,745 @@
+collection_id,customer_id,contact_date,contact_method,collection_status,promised_amount,promised_payment_date,next_follow_up_date,assigned_analyst,notes
+1,1,2026-12-31,Meeting,Payment Plan,20474.61,2027-01-11,2027-01-14,Analyst C,Collection activity: Payment Plan
+2,2,2026-12-31,Email,Payment Plan,1616.88,2027-01-19,2027-01-07,Analyst D,Collection activity: Payment Plan
+3,3,2026-12-31,Phone,Payment Plan,4165.7,2027-01-14,2027-01-10,Analyst B,Collection activity: Payment Plan
+4,3,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst C,Collection activity: Reminder Sent
+5,4,2026-12-31,Phone,Reminder Sent,,,2027-01-03,Analyst B,Collection activity: Reminder Sent
+6,5,2026-12-31,Meeting,Reminder Sent,,,2027-01-08,Analyst A,Collection activity: Reminder Sent
+7,5,2026-12-31,Phone,Reminder Sent,,,2027-01-03,Analyst D,Collection activity: Reminder Sent
+8,5,2026-12-31,Email,Dispute,,,2027-01-04,Analyst C,Collection activity: Dispute
+9,5,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst B,Collection activity: Reminder Sent
+10,6,2026-12-31,Phone,Promise to Pay,41167.83,2027-01-27,2027-01-10,Analyst A,Collection activity: Promise to Pay
+11,6,2026-12-31,Meeting,Dispute,,,2027-01-04,Analyst B,Collection activity: Dispute
+12,7,2026-12-31,Phone,Reminder Sent,,,2027-01-07,Analyst D,Collection activity: Reminder Sent
+13,8,2026-12-31,Phone,No Response,,,2027-01-10,Analyst D,Collection activity: No Response
+14,8,2026-12-31,Phone,Escalated,,,2027-01-06,Analyst A,Collection activity: Escalated
+15,8,2026-12-31,Meeting,Payment Plan,18337.9,2027-01-27,2027-01-13,Analyst D,Collection activity: Payment Plan
+16,9,2026-12-31,Email,No Response,,,2027-01-05,Analyst A,Collection activity: No Response
+17,9,2026-12-31,Email,No Response,,,2027-01-05,Analyst D,Collection activity: No Response
+18,10,2026-12-31,Email,No Response,,,2027-01-13,Analyst C,Collection activity: No Response
+19,11,2026-12-31,Phone,Dispute,,,2027-01-09,Analyst A,Collection activity: Dispute
+20,11,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst D,Collection activity: Reminder Sent
+21,11,2026-12-31,Meeting,Reminder Sent,,,2027-01-08,Analyst B,Collection activity: Reminder Sent
+22,11,2026-12-31,Email,Escalated,,,2027-01-04,Analyst B,Collection activity: Escalated
+23,12,2026-12-31,Meeting,No Response,,,2027-01-13,Analyst D,Collection activity: No Response
+24,12,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst C,Collection activity: Reminder Sent
+25,12,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst D,Collection activity: Reminder Sent
+26,13,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst C,Collection activity: Reminder Sent
+27,13,2026-12-31,Email,Payment Plan,34057.89,2027-01-07,2027-01-12,Analyst A,Collection activity: Payment Plan
+28,13,2026-12-31,Email,Escalated,,,2027-01-13,Analyst C,Collection activity: Escalated
+29,13,2026-12-31,Phone,No Response,,,2027-01-07,Analyst A,Collection activity: No Response
+30,14,2026-12-31,Email,Escalated,,,2027-01-13,Analyst A,Collection activity: Escalated
+31,15,2026-12-31,Email,Escalated,,,2027-01-11,Analyst D,Collection activity: Escalated
+32,16,2026-12-31,Email,No Response,,,2027-01-13,Analyst A,Collection activity: No Response
+33,16,2026-12-31,Email,Promise to Pay,1029.06,2027-01-13,2027-01-12,Analyst C,Collection activity: Promise to Pay
+34,18,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst A,Collection activity: Reminder Sent
+35,18,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst D,Collection activity: Reminder Sent
+36,18,2026-12-31,Email,No Response,,,2027-01-13,Analyst B,Collection activity: No Response
+37,18,2026-12-31,Email,Dispute,,,2027-01-11,Analyst B,Collection activity: Dispute
+38,19,2026-12-31,Email,No Response,,,2027-01-13,Analyst B,Collection activity: No Response
+39,19,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst D,Collection activity: Reminder Sent
+40,20,2026-12-31,Meeting,Reminder Sent,,,2027-01-06,Analyst C,Collection activity: Reminder Sent
+41,20,2026-12-31,Meeting,Dispute,,,2027-01-09,Analyst C,Collection activity: Dispute
+42,20,2026-12-31,Email,Dispute,,,2027-01-10,Analyst B,Collection activity: Dispute
+43,20,2026-12-31,Email,Dispute,,,2027-01-14,Analyst C,Collection activity: Dispute
+44,21,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst A,Collection activity: Reminder Sent
+45,21,2026-12-31,Email,Promise to Pay,1155.13,2027-01-19,2027-01-10,Analyst B,Collection activity: Promise to Pay
+46,21,2026-12-31,Email,No Response,,,2027-01-06,Analyst A,Collection activity: No Response
+47,22,2026-12-31,Email,Pending Suspension,,,2027-01-10,Analyst C,Collection activity: Pending Suspension
+48,22,2026-12-31,Phone,Pending Suspension,,,2027-01-12,Analyst B,Collection activity: Pending Suspension
+49,22,2026-12-31,Meeting,No Response,,,2027-01-06,Analyst B,Collection activity: No Response
+50,23,2026-12-31,Email,Promise to Pay,6337.88,2027-01-10,2027-01-12,Analyst D,Collection activity: Promise to Pay
+51,23,2026-12-31,Email,Escalated,,,2027-01-07,Analyst D,Collection activity: Escalated
+52,23,2026-12-31,Portal,Payment Plan,8353.06,2027-01-13,2027-01-13,Analyst C,Collection activity: Payment Plan
+53,24,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst C,Collection activity: Reminder Sent
+54,25,2026-12-31,Meeting,Escalated,,,2027-01-14,Analyst D,Collection activity: Escalated
+55,25,2026-12-31,Email,Promise to Pay,825.87,2027-01-26,2027-01-05,Analyst A,Collection activity: Promise to Pay
+56,25,2026-12-31,Phone,Dispute,,,2027-01-03,Analyst A,Collection activity: Dispute
+57,26,2026-12-31,Phone,Promise to Pay,970.35,2027-01-20,2027-01-05,Analyst B,Collection activity: Promise to Pay
+58,26,2026-12-31,Email,Payment Plan,602.98,2027-01-19,2027-01-08,Analyst D,Collection activity: Payment Plan
+59,26,2026-12-31,Email,Pending Suspension,,,2027-01-12,Analyst D,Collection activity: Pending Suspension
+60,27,2026-12-31,Portal,Payment Plan,340.03,2027-01-18,2027-01-05,Analyst C,Collection activity: Payment Plan
+61,27,2026-12-31,Email,Pending Suspension,,,2027-01-08,Analyst A,Collection activity: Pending Suspension
+62,27,2026-12-31,Email,Escalated,,,2027-01-09,Analyst C,Collection activity: Escalated
+63,28,2026-12-31,Email,Escalated,,,2027-01-11,Analyst B,Collection activity: Escalated
+64,28,2026-12-31,Email,No Response,,,2027-01-11,Analyst A,Collection activity: No Response
+65,28,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst C,Collection activity: Reminder Sent
+66,29,2026-12-31,Phone,Promise to Pay,14252.35,2027-01-26,2027-01-12,Analyst C,Collection activity: Promise to Pay
+67,29,2026-12-31,Email,Promise to Pay,8631.02,2027-01-12,2027-01-06,Analyst C,Collection activity: Promise to Pay
+68,31,2026-12-31,Email,Escalated,,,2027-01-05,Analyst A,Collection activity: Escalated
+69,31,2026-12-31,Portal,Payment Plan,7253.52,2027-01-11,2027-01-04,Analyst C,Collection activity: Payment Plan
+70,31,2026-12-31,Email,No Response,,,2027-01-09,Analyst A,Collection activity: No Response
+71,32,2026-12-31,Email,Payment Plan,17544.61,2027-01-23,2027-01-05,Analyst C,Collection activity: Payment Plan
+72,32,2026-12-31,Email,Payment Plan,11131.72,2027-01-06,2027-01-09,Analyst B,Collection activity: Payment Plan
+73,32,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst D,Collection activity: Reminder Sent
+74,33,2026-12-31,Phone,Escalated,,,2027-01-05,Analyst D,Collection activity: Escalated
+75,33,2026-12-31,Phone,Payment Plan,5976.99,2027-01-26,2027-01-13,Analyst D,Collection activity: Payment Plan
+76,33,2026-12-31,Email,No Response,,,2027-01-05,Analyst C,Collection activity: No Response
+77,34,2026-12-31,Portal,Promise to Pay,1426.65,2027-01-05,2027-01-09,Analyst A,Collection activity: Promise to Pay
+78,34,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst A,Collection activity: Reminder Sent
+79,34,2026-12-31,Phone,Promise to Pay,1402.5,2027-01-07,2027-01-10,Analyst A,Collection activity: Promise to Pay
+80,35,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst B,Collection activity: Reminder Sent
+81,35,2026-12-31,Phone,No Response,,,2027-01-06,Analyst B,Collection activity: No Response
+82,36,2026-12-31,Email,No Response,,,2027-01-05,Analyst A,Collection activity: No Response
+83,36,2026-12-31,Meeting,Reminder Sent,,,2027-01-11,Analyst D,Collection activity: Reminder Sent
+84,37,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst D,Collection activity: Reminder Sent
+85,37,2026-12-31,Phone,Promise to Pay,3487.13,2027-01-12,2027-01-06,Analyst C,Collection activity: Promise to Pay
+86,38,2026-12-31,Phone,Promise to Pay,3322.12,2027-01-26,2027-01-14,Analyst C,Collection activity: Promise to Pay
+87,38,2026-12-31,Email,Payment Plan,3512.84,2027-01-19,2027-01-07,Analyst A,Collection activity: Payment Plan
+88,38,2026-12-31,Email,Pending Suspension,,,2027-01-03,Analyst C,Collection activity: Pending Suspension
+89,39,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst A,Collection activity: Reminder Sent
+90,40,2026-12-31,Phone,No Response,,,2027-01-14,Analyst D,Collection activity: No Response
+91,40,2026-12-31,Phone,Escalated,,,2027-01-03,Analyst C,Collection activity: Escalated
+92,40,2026-12-31,Email,Promise to Pay,2623.7,2027-01-04,2027-01-13,Analyst D,Collection activity: Promise to Pay
+93,40,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst A,Collection activity: Reminder Sent
+94,41,2026-12-31,Meeting,No Response,,,2027-01-05,Analyst B,Collection activity: No Response
+95,41,2026-12-31,Portal,No Response,,,2027-01-04,Analyst B,Collection activity: No Response
+96,41,2026-12-31,Meeting,Promise to Pay,770.45,2027-01-29,2027-01-04,Analyst A,Collection activity: Promise to Pay
+97,41,2026-12-31,Portal,Promise to Pay,1546.89,2027-01-29,2027-01-12,Analyst C,Collection activity: Promise to Pay
+98,43,2026-12-31,Email,No Response,,,2027-01-08,Analyst A,Collection activity: No Response
+99,43,2026-12-31,Portal,Payment Plan,46131.1,2027-01-15,2027-01-04,Analyst D,Collection activity: Payment Plan
+100,44,2026-12-31,Email,Promise to Pay,879.75,2027-01-03,2027-01-04,Analyst D,Collection activity: Promise to Pay
+101,45,2026-12-31,Email,Payment Plan,36216.91,2027-01-27,2027-01-12,Analyst B,Collection activity: Payment Plan
+102,45,2026-12-31,Email,Promise to Pay,49564.79,2027-01-14,2027-01-08,Analyst B,Collection activity: Promise to Pay
+103,45,2026-12-31,Email,Payment Plan,41464.76,2027-01-22,2027-01-06,Analyst D,Collection activity: Payment Plan
+104,46,2026-12-31,Phone,Reminder Sent,,,2027-01-14,Analyst C,Collection activity: Reminder Sent
+105,46,2026-12-31,Email,No Response,,,2027-01-08,Analyst A,Collection activity: No Response
+106,46,2026-12-31,Phone,No Response,,,2027-01-10,Analyst A,Collection activity: No Response
+107,46,2026-12-31,Phone,Reminder Sent,,,2027-01-06,Analyst D,Collection activity: Reminder Sent
+108,47,2026-12-31,Email,No Response,,,2027-01-14,Analyst B,Collection activity: No Response
+109,48,2026-12-31,Phone,Payment Plan,741.0,2027-01-16,2027-01-13,Analyst A,Collection activity: Payment Plan
+110,48,2026-12-31,Email,Payment Plan,853.37,2027-01-26,2027-01-03,Analyst D,Collection activity: Payment Plan
+111,48,2026-12-31,Email,Dispute,,,2027-01-12,Analyst C,Collection activity: Dispute
+112,49,2026-12-31,Email,Dispute,,,2027-01-08,Analyst B,Collection activity: Dispute
+113,50,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst D,Collection activity: Reminder Sent
+114,50,2026-12-31,Email,Promise to Pay,2569.52,2027-01-21,2027-01-11,Analyst B,Collection activity: Promise to Pay
+115,50,2026-12-31,Email,No Response,,,2027-01-04,Analyst B,Collection activity: No Response
+116,50,2026-12-31,Email,No Response,,,2027-01-06,Analyst B,Collection activity: No Response
+117,51,2026-12-31,Portal,Promise to Pay,1469.33,2027-01-19,2027-01-08,Analyst C,Collection activity: Promise to Pay
+118,51,2026-12-31,Phone,Reminder Sent,,,2027-01-07,Analyst C,Collection activity: Reminder Sent
+119,52,2026-12-31,Email,Escalated,,,2027-01-13,Analyst B,Collection activity: Escalated
+120,53,2026-12-31,Phone,Promise to Pay,1025.25,2027-01-22,2027-01-07,Analyst C,Collection activity: Promise to Pay
+121,53,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst B,Collection activity: Reminder Sent
+122,53,2026-12-31,Phone,No Response,,,2027-01-03,Analyst B,Collection activity: No Response
+123,53,2026-12-31,Phone,Payment Plan,1282.79,2027-01-24,2027-01-05,Analyst D,Collection activity: Payment Plan
+124,54,2026-12-31,Meeting,Promise to Pay,4808.05,2027-01-18,2027-01-05,Analyst D,Collection activity: Promise to Pay
+125,54,2026-12-31,Email,Promise to Pay,4304.08,2027-01-05,2027-01-11,Analyst B,Collection activity: Promise to Pay
+126,55,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst B,Collection activity: Reminder Sent
+127,55,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst A,Collection activity: Reminder Sent
+128,55,2026-12-31,Phone,Reminder Sent,,,2027-01-13,Analyst C,Collection activity: Reminder Sent
+129,57,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst D,Collection activity: Reminder Sent
+130,57,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst B,Collection activity: Reminder Sent
+131,58,2026-12-31,Phone,Reminder Sent,,,2027-01-06,Analyst C,Collection activity: Reminder Sent
+132,58,2026-12-31,Phone,Reminder Sent,,,2027-01-14,Analyst C,Collection activity: Reminder Sent
+133,58,2026-12-31,Email,No Response,,,2027-01-12,Analyst C,Collection activity: No Response
+134,59,2026-12-31,Email,Pending Suspension,,,2027-01-09,Analyst A,Collection activity: Pending Suspension
+135,59,2026-12-31,Email,Payment Plan,9216.93,2027-01-14,2027-01-05,Analyst D,Collection activity: Payment Plan
+136,59,2026-12-31,Email,Promise to Pay,5244.04,2027-01-06,2027-01-04,Analyst A,Collection activity: Promise to Pay
+137,59,2026-12-31,Phone,No Response,,,2027-01-07,Analyst C,Collection activity: No Response
+138,60,2026-12-31,Email,Pending Suspension,,,2027-01-12,Analyst B,Collection activity: Pending Suspension
+139,60,2026-12-31,Email,No Response,,,2027-01-03,Analyst A,Collection activity: No Response
+140,60,2026-12-31,Phone,No Response,,,2027-01-11,Analyst B,Collection activity: No Response
+141,61,2026-12-31,Email,No Response,,,2027-01-10,Analyst D,Collection activity: No Response
+142,61,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst A,Collection activity: Reminder Sent
+143,61,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst A,Collection activity: Reminder Sent
+144,61,2026-12-31,Email,Promise to Pay,8073.37,2027-01-15,2027-01-14,Analyst D,Collection activity: Promise to Pay
+145,62,2026-12-31,Portal,No Response,,,2027-01-07,Analyst C,Collection activity: No Response
+146,62,2026-12-31,Meeting,Pending Suspension,,,2027-01-04,Analyst D,Collection activity: Pending Suspension
+147,63,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst D,Collection activity: Reminder Sent
+148,63,2026-12-31,Email,No Response,,,2027-01-11,Analyst B,Collection activity: No Response
+149,63,2026-12-31,Meeting,Reminder Sent,,,2027-01-11,Analyst D,Collection activity: Reminder Sent
+150,63,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst C,Collection activity: Reminder Sent
+151,64,2026-12-31,Phone,Promise to Pay,23041.28,2027-01-05,2027-01-03,Analyst D,Collection activity: Promise to Pay
+152,65,2026-12-31,Phone,No Response,,,2027-01-04,Analyst D,Collection activity: No Response
+153,65,2026-12-31,Email,No Response,,,2027-01-04,Analyst D,Collection activity: No Response
+154,65,2026-12-31,Phone,No Response,,,2027-01-05,Analyst B,Collection activity: No Response
+155,66,2026-12-31,Email,No Response,,,2027-01-14,Analyst C,Collection activity: No Response
+156,66,2026-12-31,Meeting,No Response,,,2027-01-11,Analyst A,Collection activity: No Response
+157,67,2026-12-31,Phone,Payment Plan,973.92,2027-01-24,2027-01-08,Analyst A,Collection activity: Payment Plan
+158,67,2026-12-31,Email,No Response,,,2027-01-07,Analyst A,Collection activity: No Response
+159,68,2026-12-31,Email,Promise to Pay,7381.61,2027-01-16,2027-01-08,Analyst C,Collection activity: Promise to Pay
+160,68,2026-12-31,Email,No Response,,,2027-01-13,Analyst C,Collection activity: No Response
+161,68,2026-12-31,Email,No Response,,,2027-01-05,Analyst C,Collection activity: No Response
+162,68,2026-12-31,Email,Promise to Pay,3480.6,2027-01-25,2027-01-05,Analyst C,Collection activity: Promise to Pay
+163,69,2026-12-31,Phone,Reminder Sent,,,2027-01-09,Analyst C,Collection activity: Reminder Sent
+164,69,2026-12-31,Portal,No Response,,,2027-01-04,Analyst C,Collection activity: No Response
+165,70,2026-12-31,Phone,Payment Plan,1774.4,2027-01-06,2027-01-14,Analyst A,Collection activity: Payment Plan
+166,70,2026-12-31,Email,Payment Plan,1599.82,2027-01-27,2027-01-12,Analyst B,Collection activity: Payment Plan
+167,71,2026-12-31,Email,Promise to Pay,5124.57,2027-01-18,2027-01-13,Analyst A,Collection activity: Promise to Pay
+168,71,2026-12-31,Email,Payment Plan,9796.94,2027-01-23,2027-01-10,Analyst A,Collection activity: Payment Plan
+169,71,2026-12-31,Phone,No Response,,,2027-01-14,Analyst B,Collection activity: No Response
+170,71,2026-12-31,Email,Promise to Pay,9222.6,2027-01-26,2027-01-04,Analyst C,Collection activity: Promise to Pay
+171,72,2026-12-31,Phone,Promise to Pay,237.04,2027-01-18,2027-01-07,Analyst B,Collection activity: Promise to Pay
+172,73,2026-12-31,Email,No Response,,,2027-01-07,Analyst A,Collection activity: No Response
+173,73,2026-12-31,Email,No Response,,,2027-01-09,Analyst B,Collection activity: No Response
+174,73,2026-12-31,Meeting,No Response,,,2027-01-12,Analyst A,Collection activity: No Response
+175,74,2026-12-31,Email,Payment Plan,1445.73,2027-01-25,2027-01-04,Analyst B,Collection activity: Payment Plan
+176,74,2026-12-31,Phone,Reminder Sent,,,2027-01-05,Analyst C,Collection activity: Reminder Sent
+177,74,2026-12-31,Meeting,No Response,,,2027-01-11,Analyst C,Collection activity: No Response
+178,75,2026-12-31,Meeting,Reminder Sent,,,2027-01-08,Analyst B,Collection activity: Reminder Sent
+179,75,2026-12-31,Phone,Promise to Pay,2155.73,2027-01-30,2027-01-13,Analyst A,Collection activity: Promise to Pay
+180,75,2026-12-31,Phone,Pending Suspension,,,2027-01-07,Analyst C,Collection activity: Pending Suspension
+181,75,2026-12-31,Email,Promise to Pay,1006.05,2027-01-15,2027-01-10,Analyst A,Collection activity: Promise to Pay
+182,76,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst B,Collection activity: Reminder Sent
+183,77,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst D,Collection activity: Reminder Sent
+184,77,2026-12-31,Phone,Payment Plan,40.15,2027-01-24,2027-01-11,Analyst C,Collection activity: Payment Plan
+185,77,2026-12-31,Email,Dispute,,,2027-01-04,Analyst B,Collection activity: Dispute
+186,78,2026-12-31,Phone,Dispute,,,2027-01-08,Analyst C,Collection activity: Dispute
+187,79,2026-12-31,Phone,Promise to Pay,387.36,2027-01-16,2027-01-06,Analyst A,Collection activity: Promise to Pay
+188,79,2026-12-31,Meeting,Reminder Sent,,,2027-01-09,Analyst C,Collection activity: Reminder Sent
+189,79,2026-12-31,Phone,Reminder Sent,,,2027-01-05,Analyst A,Collection activity: Reminder Sent
+190,79,2026-12-31,Email,Promise to Pay,395.5,2027-01-08,2027-01-05,Analyst C,Collection activity: Promise to Pay
+191,80,2026-12-31,Email,Promise to Pay,6473.86,2027-01-13,2027-01-13,Analyst B,Collection activity: Promise to Pay
+192,80,2026-12-31,Phone,Reminder Sent,,,2027-01-06,Analyst C,Collection activity: Reminder Sent
+193,80,2026-12-31,Phone,Pending Suspension,,,2027-01-11,Analyst C,Collection activity: Pending Suspension
+194,81,2026-12-31,Email,Dispute,,,2027-01-03,Analyst D,Collection activity: Dispute
+195,82,2026-12-31,Email,Promise to Pay,5941.11,2027-01-03,2027-01-12,Analyst B,Collection activity: Promise to Pay
+196,82,2026-12-31,Email,Promise to Pay,4776.97,2027-01-05,2027-01-07,Analyst D,Collection activity: Promise to Pay
+197,82,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst A,Collection activity: Reminder Sent
+198,82,2026-12-31,Email,Pending Suspension,,,2027-01-07,Analyst C,Collection activity: Pending Suspension
+199,83,2026-12-31,Email,Payment Plan,2192.53,2027-01-25,2027-01-13,Analyst D,Collection activity: Payment Plan
+200,83,2026-12-31,Email,Promise to Pay,2303.88,2027-01-03,2027-01-12,Analyst B,Collection activity: Promise to Pay
+201,84,2026-12-31,Email,Promise to Pay,1774.47,2027-01-19,2027-01-03,Analyst B,Collection activity: Promise to Pay
+202,84,2026-12-31,Email,No Response,,,2027-01-13,Analyst D,Collection activity: No Response
+203,84,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst C,Collection activity: Reminder Sent
+204,84,2026-12-31,Phone,No Response,,,2027-01-11,Analyst C,Collection activity: No Response
+205,85,2026-12-31,Email,No Response,,,2027-01-03,Analyst C,Collection activity: No Response
+206,86,2026-12-31,Email,Payment Plan,211.24,2027-01-08,2027-01-03,Analyst A,Collection activity: Payment Plan
+207,86,2026-12-31,Email,Promise to Pay,166.92,2027-01-28,2027-01-08,Analyst A,Collection activity: Promise to Pay
+208,86,2026-12-31,Phone,Reminder Sent,,,2027-01-07,Analyst B,Collection activity: Reminder Sent
+209,87,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst B,Collection activity: Reminder Sent
+210,87,2026-12-31,Phone,Escalated,,,2027-01-14,Analyst B,Collection activity: Escalated
+211,87,2026-12-31,Email,Escalated,,,2027-01-11,Analyst B,Collection activity: Escalated
+212,88,2026-12-31,Email,Dispute,,,2027-01-14,Analyst D,Collection activity: Dispute
+213,88,2026-12-31,Email,Escalated,,,2027-01-10,Analyst A,Collection activity: Escalated
+214,88,2026-12-31,Portal,No Response,,,2027-01-07,Analyst A,Collection activity: No Response
+215,89,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst A,Collection activity: Reminder Sent
+216,90,2026-12-31,Phone,No Response,,,2027-01-11,Analyst C,Collection activity: No Response
+217,90,2026-12-31,Phone,No Response,,,2027-01-11,Analyst A,Collection activity: No Response
+218,91,2026-12-31,Email,Promise to Pay,1012.12,2027-01-15,2027-01-03,Analyst C,Collection activity: Promise to Pay
+219,92,2026-12-31,Phone,Promise to Pay,1528.32,2027-01-22,2027-01-05,Analyst A,Collection activity: Promise to Pay
+220,92,2026-12-31,Portal,Reminder Sent,,,2027-01-14,Analyst D,Collection activity: Reminder Sent
+221,92,2026-12-31,Email,Promise to Pay,3360.5,2027-01-23,2027-01-04,Analyst D,Collection activity: Promise to Pay
+222,93,2026-12-31,Email,Dispute,,,2027-01-11,Analyst A,Collection activity: Dispute
+223,93,2026-12-31,Email,Escalated,,,2027-01-03,Analyst D,Collection activity: Escalated
+224,94,2026-12-31,Phone,No Response,,,2027-01-10,Analyst C,Collection activity: No Response
+225,94,2026-12-31,Email,Promise to Pay,2119.4,2027-01-24,2027-01-04,Analyst A,Collection activity: Promise to Pay
+226,95,2026-12-31,Portal,Reminder Sent,,,2027-01-09,Analyst A,Collection activity: Reminder Sent
+227,95,2026-12-31,Email,Payment Plan,798.79,2027-01-07,2027-01-10,Analyst C,Collection activity: Payment Plan
+228,95,2026-12-31,Email,Dispute,,,2027-01-12,Analyst B,Collection activity: Dispute
+229,95,2026-12-31,Email,Promise to Pay,438.37,2027-01-29,2027-01-14,Analyst C,Collection activity: Promise to Pay
+230,96,2026-12-31,Email,Dispute,,,2027-01-13,Analyst D,Collection activity: Dispute
+231,96,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst C,Collection activity: Reminder Sent
+232,97,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst A,Collection activity: Reminder Sent
+233,97,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst A,Collection activity: Reminder Sent
+234,97,2026-12-31,Meeting,No Response,,,2027-01-13,Analyst A,Collection activity: No Response
+235,97,2026-12-31,Phone,Payment Plan,1166.5,2027-01-04,2027-01-06,Analyst A,Collection activity: Payment Plan
+236,98,2026-12-31,Phone,Dispute,,,2027-01-03,Analyst B,Collection activity: Dispute
+237,99,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst D,Collection activity: Reminder Sent
+238,99,2026-12-31,Email,Promise to Pay,1030.69,2027-01-05,2027-01-05,Analyst A,Collection activity: Promise to Pay
+239,99,2026-12-31,Email,No Response,,,2027-01-13,Analyst D,Collection activity: No Response
+240,100,2026-12-31,Email,No Response,,,2027-01-08,Analyst B,Collection activity: No Response
+241,100,2026-12-31,Phone,Promise to Pay,48677.94,2027-01-22,2027-01-12,Analyst D,Collection activity: Promise to Pay
+242,100,2026-12-31,Email,Payment Plan,25368.84,2027-01-18,2027-01-14,Analyst A,Collection activity: Payment Plan
+243,100,2026-12-31,Email,Escalated,,,2027-01-11,Analyst B,Collection activity: Escalated
+244,101,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst B,Collection activity: Reminder Sent
+245,101,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst A,Collection activity: Reminder Sent
+246,101,2026-12-31,Meeting,Reminder Sent,,,2027-01-05,Analyst D,Collection activity: Reminder Sent
+247,101,2026-12-31,Portal,Payment Plan,47485.17,2027-01-04,2027-01-14,Analyst A,Collection activity: Payment Plan
+248,102,2026-12-31,Meeting,No Response,,,2027-01-09,Analyst B,Collection activity: No Response
+249,103,2026-12-31,Email,Promise to Pay,3657.17,2027-01-23,2027-01-07,Analyst C,Collection activity: Promise to Pay
+250,103,2026-12-31,Email,Promise to Pay,5622.54,2027-01-07,2027-01-08,Analyst D,Collection activity: Promise to Pay
+251,104,2026-12-31,Email,Promise to Pay,97947.37,2027-01-12,2027-01-08,Analyst C,Collection activity: Promise to Pay
+252,104,2026-12-31,Meeting,Payment Plan,83699.93,2027-01-29,2027-01-09,Analyst C,Collection activity: Payment Plan
+253,105,2026-12-31,Email,Promise to Pay,11752.39,2027-01-17,2027-01-03,Analyst A,Collection activity: Promise to Pay
+254,106,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst A,Collection activity: Reminder Sent
+255,106,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst D,Collection activity: Reminder Sent
+256,107,2026-12-31,Meeting,No Response,,,2027-01-07,Analyst A,Collection activity: No Response
+257,107,2026-12-31,Email,No Response,,,2027-01-09,Analyst B,Collection activity: No Response
+258,107,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst C,Collection activity: Reminder Sent
+259,107,2026-12-31,Email,Promise to Pay,2563.66,2027-01-21,2027-01-11,Analyst B,Collection activity: Promise to Pay
+260,108,2026-12-31,Email,No Response,,,2027-01-07,Analyst D,Collection activity: No Response
+261,108,2026-12-31,Email,No Response,,,2027-01-09,Analyst A,Collection activity: No Response
+262,109,2026-12-31,Email,No Response,,,2027-01-06,Analyst C,Collection activity: No Response
+263,109,2026-12-31,Email,No Response,,,2027-01-14,Analyst D,Collection activity: No Response
+264,109,2026-12-31,Phone,No Response,,,2027-01-03,Analyst B,Collection activity: No Response
+265,109,2026-12-31,Email,Dispute,,,2027-01-14,Analyst D,Collection activity: Dispute
+266,110,2026-12-31,Email,Payment Plan,143604.0,2027-01-06,2027-01-11,Analyst A,Collection activity: Payment Plan
+267,110,2026-12-31,Email,No Response,,,2027-01-12,Analyst C,Collection activity: No Response
+268,110,2026-12-31,Portal,No Response,,,2027-01-12,Analyst D,Collection activity: No Response
+269,110,2026-12-31,Phone,No Response,,,2027-01-04,Analyst D,Collection activity: No Response
+270,111,2026-12-31,Phone,No Response,,,2027-01-06,Analyst C,Collection activity: No Response
+271,111,2026-12-31,Email,Promise to Pay,1140.19,2027-01-06,2027-01-09,Analyst C,Collection activity: Promise to Pay
+272,111,2026-12-31,Email,Promise to Pay,421.59,2027-01-25,2027-01-14,Analyst A,Collection activity: Promise to Pay
+273,112,2026-12-31,Phone,Promise to Pay,1920.39,2027-01-12,2027-01-13,Analyst C,Collection activity: Promise to Pay
+274,113,2026-12-31,Email,Promise to Pay,332.23,2027-01-23,2027-01-06,Analyst B,Collection activity: Promise to Pay
+275,114,2026-12-31,Email,Pending Suspension,,,2027-01-08,Analyst B,Collection activity: Pending Suspension
+276,114,2026-12-31,Portal,Promise to Pay,442.81,2027-01-05,2027-01-11,Analyst D,Collection activity: Promise to Pay
+277,114,2026-12-31,Email,Escalated,,,2027-01-14,Analyst B,Collection activity: Escalated
+278,114,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst B,Collection activity: Reminder Sent
+279,115,2026-12-31,Email,Pending Suspension,,,2027-01-12,Analyst C,Collection activity: Pending Suspension
+280,115,2026-12-31,Email,Promise to Pay,4997.23,2027-01-16,2027-01-11,Analyst D,Collection activity: Promise to Pay
+281,116,2026-12-31,Phone,Reminder Sent,,,2027-01-08,Analyst D,Collection activity: Reminder Sent
+282,116,2026-12-31,Meeting,Pending Suspension,,,2027-01-03,Analyst D,Collection activity: Pending Suspension
+283,116,2026-12-31,Phone,Promise to Pay,17307.26,2027-01-05,2027-01-10,Analyst B,Collection activity: Promise to Pay
+284,116,2026-12-31,Email,Escalated,,,2027-01-13,Analyst C,Collection activity: Escalated
+285,117,2026-12-31,Meeting,No Response,,,2027-01-04,Analyst A,Collection activity: No Response
+286,117,2026-12-31,Email,Promise to Pay,17514.96,2027-01-23,2027-01-05,Analyst B,Collection activity: Promise to Pay
+287,117,2026-12-31,Email,Promise to Pay,12633.95,2027-01-28,2027-01-09,Analyst C,Collection activity: Promise to Pay
+288,118,2026-12-31,Email,Promise to Pay,36690.83,2027-01-17,2027-01-09,Analyst A,Collection activity: Promise to Pay
+289,118,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst C,Collection activity: Reminder Sent
+290,119,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst A,Collection activity: Reminder Sent
+291,120,2026-12-31,Email,No Response,,,2027-01-03,Analyst D,Collection activity: No Response
+292,121,2026-12-31,Portal,No Response,,,2027-01-09,Analyst A,Collection activity: No Response
+293,121,2026-12-31,Email,Promise to Pay,1585.03,2027-01-26,2027-01-05,Analyst C,Collection activity: Promise to Pay
+294,121,2026-12-31,Email,Dispute,,,2027-01-14,Analyst C,Collection activity: Dispute
+295,122,2026-12-31,Email,No Response,,,2027-01-08,Analyst D,Collection activity: No Response
+296,122,2026-12-31,Email,Dispute,,,2027-01-04,Analyst A,Collection activity: Dispute
+297,122,2026-12-31,Phone,No Response,,,2027-01-04,Analyst C,Collection activity: No Response
+298,123,2026-12-31,Meeting,Reminder Sent,,,2027-01-10,Analyst A,Collection activity: Reminder Sent
+299,123,2026-12-31,Meeting,No Response,,,2027-01-04,Analyst B,Collection activity: No Response
+300,123,2026-12-31,Meeting,Promise to Pay,246.06,2027-01-23,2027-01-07,Analyst A,Collection activity: Promise to Pay
+301,123,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst C,Collection activity: Reminder Sent
+302,124,2026-12-31,Phone,No Response,,,2027-01-09,Analyst C,Collection activity: No Response
+303,124,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst A,Collection activity: Reminder Sent
+304,124,2026-12-31,Portal,No Response,,,2027-01-12,Analyst A,Collection activity: No Response
+305,124,2026-12-31,Phone,Dispute,,,2027-01-13,Analyst B,Collection activity: Dispute
+306,125,2026-12-31,Email,Pending Suspension,,,2027-01-05,Analyst B,Collection activity: Pending Suspension
+307,125,2026-12-31,Phone,Reminder Sent,,,2027-01-07,Analyst B,Collection activity: Reminder Sent
+308,125,2026-12-31,Portal,Dispute,,,2027-01-06,Analyst B,Collection activity: Dispute
+309,126,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst D,Collection activity: Reminder Sent
+310,126,2026-12-31,Email,No Response,,,2027-01-10,Analyst A,Collection activity: No Response
+311,126,2026-12-31,Email,No Response,,,2027-01-09,Analyst A,Collection activity: No Response
+312,128,2026-12-31,Email,Payment Plan,3133.04,2027-01-29,2027-01-08,Analyst D,Collection activity: Payment Plan
+313,129,2026-12-31,Email,Dispute,,,2027-01-07,Analyst C,Collection activity: Dispute
+314,129,2026-12-31,Meeting,Dispute,,,2027-01-13,Analyst C,Collection activity: Dispute
+315,129,2026-12-31,Email,Promise to Pay,6047.08,2027-01-20,2027-01-13,Analyst A,Collection activity: Promise to Pay
+316,130,2026-12-31,Phone,No Response,,,2027-01-13,Analyst D,Collection activity: No Response
+317,131,2026-12-31,Email,Payment Plan,1039.57,2027-01-04,2027-01-14,Analyst D,Collection activity: Payment Plan
+318,131,2026-12-31,Meeting,Dispute,,,2027-01-05,Analyst D,Collection activity: Dispute
+319,131,2026-12-31,Email,Pending Suspension,,,2027-01-11,Analyst B,Collection activity: Pending Suspension
+320,131,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst C,Collection activity: Reminder Sent
+321,132,2026-12-31,Email,Pending Suspension,,,2027-01-04,Analyst A,Collection activity: Pending Suspension
+322,132,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst B,Collection activity: Reminder Sent
+323,132,2026-12-31,Email,Promise to Pay,22489.32,2027-01-07,2027-01-14,Analyst B,Collection activity: Promise to Pay
+324,133,2026-12-31,Email,Dispute,,,2027-01-11,Analyst B,Collection activity: Dispute
+325,133,2026-12-31,Phone,Payment Plan,4683.7,2027-01-04,2027-01-05,Analyst C,Collection activity: Payment Plan
+326,134,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst D,Collection activity: Reminder Sent
+327,134,2026-12-31,Email,No Response,,,2027-01-12,Analyst B,Collection activity: No Response
+328,134,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst C,Collection activity: Reminder Sent
+329,134,2026-12-31,Phone,Payment Plan,1098.59,2027-01-16,2027-01-11,Analyst A,Collection activity: Payment Plan
+330,135,2026-12-31,Email,Payment Plan,3405.85,2027-01-09,2027-01-05,Analyst B,Collection activity: Payment Plan
+331,135,2026-12-31,Email,Promise to Pay,2867.68,2027-01-23,2027-01-08,Analyst A,Collection activity: Promise to Pay
+332,135,2026-12-31,Portal,No Response,,,2027-01-05,Analyst B,Collection activity: No Response
+333,136,2026-12-31,Meeting,Dispute,,,2027-01-05,Analyst C,Collection activity: Dispute
+334,136,2026-12-31,Email,No Response,,,2027-01-06,Analyst D,Collection activity: No Response
+335,137,2026-12-31,Email,Escalated,,,2027-01-13,Analyst B,Collection activity: Escalated
+336,137,2026-12-31,Email,No Response,,,2027-01-14,Analyst B,Collection activity: No Response
+337,137,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst A,Collection activity: Reminder Sent
+338,137,2026-12-31,Email,Escalated,,,2027-01-08,Analyst A,Collection activity: Escalated
+339,138,2026-12-31,Email,No Response,,,2027-01-11,Analyst A,Collection activity: No Response
+340,138,2026-12-31,Phone,Dispute,,,2027-01-11,Analyst A,Collection activity: Dispute
+341,138,2026-12-31,Email,No Response,,,2027-01-08,Analyst C,Collection activity: No Response
+342,138,2026-12-31,Phone,Promise to Pay,41.58,2027-01-19,2027-01-04,Analyst D,Collection activity: Promise to Pay
+343,139,2026-12-31,Email,Pending Suspension,,,2027-01-09,Analyst A,Collection activity: Pending Suspension
+344,140,2026-12-31,Email,Promise to Pay,321.89,2027-01-25,2027-01-03,Analyst D,Collection activity: Promise to Pay
+345,140,2026-12-31,Email,Dispute,,,2027-01-14,Analyst B,Collection activity: Dispute
+346,141,2026-12-31,Email,Promise to Pay,659.61,2027-01-10,2027-01-12,Analyst B,Collection activity: Promise to Pay
+347,141,2026-12-31,Email,Escalated,,,2027-01-08,Analyst B,Collection activity: Escalated
+348,141,2026-12-31,Phone,No Response,,,2027-01-13,Analyst D,Collection activity: No Response
+349,141,2026-12-31,Email,Escalated,,,2027-01-07,Analyst B,Collection activity: Escalated
+350,142,2026-12-31,Phone,Dispute,,,2027-01-06,Analyst B,Collection activity: Dispute
+351,143,2026-12-31,Email,Promise to Pay,188228.73,2027-01-14,2027-01-06,Analyst D,Collection activity: Promise to Pay
+352,143,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst B,Collection activity: Reminder Sent
+353,144,2026-12-31,Phone,Dispute,,,2027-01-09,Analyst C,Collection activity: Dispute
+354,145,2026-12-31,Meeting,Payment Plan,956.64,2027-01-13,2027-01-13,Analyst C,Collection activity: Payment Plan
+355,145,2026-12-31,Phone,Dispute,,,2027-01-12,Analyst A,Collection activity: Dispute
+356,146,2026-12-31,Phone,Reminder Sent,,,2027-01-09,Analyst C,Collection activity: Reminder Sent
+357,146,2026-12-31,Email,Escalated,,,2027-01-10,Analyst D,Collection activity: Escalated
+358,146,2026-12-31,Meeting,Dispute,,,2027-01-09,Analyst A,Collection activity: Dispute
+359,146,2026-12-31,Portal,Reminder Sent,,,2027-01-13,Analyst A,Collection activity: Reminder Sent
+360,147,2026-12-31,Email,Escalated,,,2027-01-09,Analyst D,Collection activity: Escalated
+361,147,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst A,Collection activity: Reminder Sent
+362,147,2026-12-31,Portal,Promise to Pay,904.35,2027-01-26,2027-01-08,Analyst D,Collection activity: Promise to Pay
+363,147,2026-12-31,Email,Promise to Pay,886.08,2027-01-25,2027-01-04,Analyst C,Collection activity: Promise to Pay
+364,148,2026-12-31,Email,Payment Plan,2239.2,2027-01-20,2027-01-14,Analyst C,Collection activity: Payment Plan
+365,149,2026-12-31,Phone,No Response,,,2027-01-13,Analyst B,Collection activity: No Response
+366,149,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst C,Collection activity: Reminder Sent
+367,150,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst C,Collection activity: Reminder Sent
+368,151,2026-12-31,Email,Promise to Pay,7888.2,2027-01-20,2027-01-07,Analyst D,Collection activity: Promise to Pay
+369,151,2026-12-31,Phone,Pending Suspension,,,2027-01-04,Analyst B,Collection activity: Pending Suspension
+370,151,2026-12-31,Phone,Pending Suspension,,,2027-01-08,Analyst A,Collection activity: Pending Suspension
+371,152,2026-12-31,Phone,No Response,,,2027-01-07,Analyst A,Collection activity: No Response
+372,152,2026-12-31,Email,No Response,,,2027-01-09,Analyst D,Collection activity: No Response
+373,153,2026-12-31,Email,Promise to Pay,1722.46,2027-01-25,2027-01-10,Analyst A,Collection activity: Promise to Pay
+374,153,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst D,Collection activity: Reminder Sent
+375,154,2026-12-31,Meeting,Reminder Sent,,,2027-01-06,Analyst D,Collection activity: Reminder Sent
+376,154,2026-12-31,Email,No Response,,,2027-01-12,Analyst A,Collection activity: No Response
+377,155,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst A,Collection activity: Reminder Sent
+378,155,2026-12-31,Meeting,Promise to Pay,560.15,2027-01-07,2027-01-13,Analyst D,Collection activity: Promise to Pay
+379,155,2026-12-31,Email,Payment Plan,1666.69,2027-01-21,2027-01-10,Analyst A,Collection activity: Payment Plan
+380,155,2026-12-31,Email,Promise to Pay,476.06,2027-01-17,2027-01-11,Analyst B,Collection activity: Promise to Pay
+381,156,2026-12-31,Email,Pending Suspension,,,2027-01-11,Analyst A,Collection activity: Pending Suspension
+382,156,2026-12-31,Meeting,Reminder Sent,,,2027-01-06,Analyst A,Collection activity: Reminder Sent
+383,156,2026-12-31,Email,Pending Suspension,,,2027-01-05,Analyst C,Collection activity: Pending Suspension
+384,157,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst B,Collection activity: Reminder Sent
+385,158,2026-12-31,Email,Promise to Pay,53930.3,2027-01-28,2027-01-06,Analyst B,Collection activity: Promise to Pay
+386,158,2026-12-31,Phone,Promise to Pay,74194.67,2027-01-26,2027-01-09,Analyst A,Collection activity: Promise to Pay
+387,158,2026-12-31,Email,No Response,,,2027-01-07,Analyst D,Collection activity: No Response
+388,159,2026-12-31,Email,Reminder Sent,,,2027-01-08,Analyst D,Collection activity: Reminder Sent
+389,159,2026-12-31,Email,Pending Suspension,,,2027-01-07,Analyst D,Collection activity: Pending Suspension
+390,160,2026-12-31,Meeting,Reminder Sent,,,2027-01-12,Analyst C,Collection activity: Reminder Sent
+391,160,2026-12-31,Phone,Promise to Pay,2487.97,2027-01-29,2027-01-04,Analyst C,Collection activity: Promise to Pay
+392,161,2026-12-31,Email,Promise to Pay,1427.06,2027-01-23,2027-01-11,Analyst D,Collection activity: Promise to Pay
+393,161,2026-12-31,Email,Payment Plan,1131.08,2027-01-29,2027-01-03,Analyst D,Collection activity: Payment Plan
+394,161,2026-12-31,Meeting,Reminder Sent,,,2027-01-10,Analyst C,Collection activity: Reminder Sent
+395,161,2026-12-31,Phone,No Response,,,2027-01-10,Analyst A,Collection activity: No Response
+396,162,2026-12-31,Email,Reminder Sent,,,2027-01-08,Analyst C,Collection activity: Reminder Sent
+397,163,2026-12-31,Phone,Reminder Sent,,,2027-01-13,Analyst B,Collection activity: Reminder Sent
+398,164,2026-12-31,Phone,No Response,,,2027-01-09,Analyst D,Collection activity: No Response
+399,165,2026-12-31,Email,Promise to Pay,1779.05,2027-01-29,2027-01-07,Analyst B,Collection activity: Promise to Pay
+400,165,2026-12-31,Email,Pending Suspension,,,2027-01-07,Analyst B,Collection activity: Pending Suspension
+401,165,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst D,Collection activity: Reminder Sent
+402,165,2026-12-31,Meeting,No Response,,,2027-01-04,Analyst B,Collection activity: No Response
+403,166,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst C,Collection activity: Reminder Sent
+404,166,2026-12-31,Portal,Reminder Sent,,,2027-01-06,Analyst C,Collection activity: Reminder Sent
+405,167,2026-12-31,Email,No Response,,,2027-01-05,Analyst C,Collection activity: No Response
+406,167,2026-12-31,Email,Promise to Pay,591.16,2027-01-15,2027-01-04,Analyst A,Collection activity: Promise to Pay
+407,167,2026-12-31,Phone,No Response,,,2027-01-14,Analyst A,Collection activity: No Response
+408,167,2026-12-31,Email,No Response,,,2027-01-14,Analyst B,Collection activity: No Response
+409,168,2026-12-31,Email,Promise to Pay,10141.66,2027-01-07,2027-01-03,Analyst C,Collection activity: Promise to Pay
+410,168,2026-12-31,Email,Dispute,,,2027-01-11,Analyst A,Collection activity: Dispute
+411,169,2026-12-31,Email,No Response,,,2027-01-08,Analyst B,Collection activity: No Response
+412,169,2026-12-31,Phone,Dispute,,,2027-01-07,Analyst B,Collection activity: Dispute
+413,169,2026-12-31,Email,No Response,,,2027-01-10,Analyst B,Collection activity: No Response
+414,169,2026-12-31,Email,No Response,,,2027-01-05,Analyst B,Collection activity: No Response
+415,170,2026-12-31,Email,No Response,,,2027-01-04,Analyst C,Collection activity: No Response
+416,170,2026-12-31,Phone,No Response,,,2027-01-10,Analyst D,Collection activity: No Response
+417,170,2026-12-31,Email,No Response,,,2027-01-04,Analyst A,Collection activity: No Response
+418,170,2026-12-31,Email,Dispute,,,2027-01-04,Analyst C,Collection activity: Dispute
+419,171,2026-12-31,Email,No Response,,,2027-01-12,Analyst D,Collection activity: No Response
+420,172,2026-12-31,Email,No Response,,,2027-01-14,Analyst B,Collection activity: No Response
+421,172,2026-12-31,Email,No Response,,,2027-01-08,Analyst D,Collection activity: No Response
+422,173,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst B,Collection activity: Reminder Sent
+423,174,2026-12-31,Email,Payment Plan,52326.85,2027-01-19,2027-01-03,Analyst A,Collection activity: Payment Plan
+424,174,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst A,Collection activity: Reminder Sent
+425,174,2026-12-31,Meeting,Pending Suspension,,,2027-01-09,Analyst A,Collection activity: Pending Suspension
+426,174,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst D,Collection activity: Reminder Sent
+427,175,2026-12-31,Email,Dispute,,,2027-01-03,Analyst B,Collection activity: Dispute
+428,176,2026-12-31,Phone,Reminder Sent,,,2027-01-06,Analyst C,Collection activity: Reminder Sent
+429,176,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst B,Collection activity: Reminder Sent
+430,176,2026-12-31,Phone,Promise to Pay,5145.3,2027-01-18,2027-01-14,Analyst D,Collection activity: Promise to Pay
+431,177,2026-12-31,Meeting,Payment Plan,3054.35,2027-01-21,2027-01-14,Analyst C,Collection activity: Payment Plan
+432,178,2026-12-31,Email,Promise to Pay,18981.37,2027-01-21,2027-01-09,Analyst A,Collection activity: Promise to Pay
+433,178,2026-12-31,Email,Escalated,,,2027-01-13,Analyst D,Collection activity: Escalated
+434,179,2026-12-31,Phone,Dispute,,,2027-01-13,Analyst A,Collection activity: Dispute
+435,179,2026-12-31,Email,No Response,,,2027-01-08,Analyst D,Collection activity: No Response
+436,179,2026-12-31,Phone,Promise to Pay,29773.37,2027-01-04,2027-01-09,Analyst A,Collection activity: Promise to Pay
+437,179,2026-12-31,Email,Promise to Pay,18682.79,2027-01-25,2027-01-12,Analyst D,Collection activity: Promise to Pay
+438,180,2026-12-31,Email,Dispute,,,2027-01-12,Analyst B,Collection activity: Dispute
+439,180,2026-12-31,Meeting,Payment Plan,52297.62,2027-01-16,2027-01-13,Analyst C,Collection activity: Payment Plan
+440,180,2026-12-31,Email,Dispute,,,2027-01-05,Analyst D,Collection activity: Dispute
+441,180,2026-12-31,Meeting,No Response,,,2027-01-06,Analyst A,Collection activity: No Response
+442,181,2026-12-31,Email,No Response,,,2027-01-14,Analyst C,Collection activity: No Response
+443,181,2026-12-31,Phone,Promise to Pay,9863.72,2027-01-19,2027-01-11,Analyst C,Collection activity: Promise to Pay
+444,181,2026-12-31,Meeting,Reminder Sent,,,2027-01-03,Analyst D,Collection activity: Reminder Sent
+445,181,2026-12-31,Email,Dispute,,,2027-01-10,Analyst D,Collection activity: Dispute
+446,182,2026-12-31,Email,Escalated,,,2027-01-06,Analyst D,Collection activity: Escalated
+447,183,2026-12-31,Phone,Reminder Sent,,,2027-01-04,Analyst C,Collection activity: Reminder Sent
+448,184,2026-12-31,Meeting,No Response,,,2027-01-11,Analyst D,Collection activity: No Response
+449,184,2026-12-31,Phone,Reminder Sent,,,2027-01-08,Analyst A,Collection activity: Reminder Sent
+450,184,2026-12-31,Email,Promise to Pay,401.55,2027-01-17,2027-01-04,Analyst A,Collection activity: Promise to Pay
+451,185,2026-12-31,Phone,No Response,,,2027-01-08,Analyst D,Collection activity: No Response
+452,185,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst D,Collection activity: Reminder Sent
+453,186,2026-12-31,Phone,Reminder Sent,,,2027-01-04,Analyst B,Collection activity: Reminder Sent
+454,186,2026-12-31,Email,No Response,,,2027-01-09,Analyst B,Collection activity: No Response
+455,187,2026-12-31,Phone,Promise to Pay,684.91,2027-01-22,2027-01-04,Analyst B,Collection activity: Promise to Pay
+456,187,2026-12-31,Email,Reminder Sent,,,2027-01-08,Analyst D,Collection activity: Reminder Sent
+457,187,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst C,Collection activity: Reminder Sent
+458,187,2026-12-31,Meeting,Promise to Pay,289.83,2027-01-05,2027-01-13,Analyst C,Collection activity: Promise to Pay
+459,188,2026-12-31,Email,Dispute,,,2027-01-05,Analyst B,Collection activity: Dispute
+460,188,2026-12-31,Phone,Reminder Sent,,,2027-01-10,Analyst A,Collection activity: Reminder Sent
+461,188,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst D,Collection activity: Reminder Sent
+462,189,2026-12-31,Phone,No Response,,,2027-01-06,Analyst B,Collection activity: No Response
+463,189,2026-12-31,Email,Dispute,,,2027-01-13,Analyst C,Collection activity: Dispute
+464,190,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst B,Collection activity: Reminder Sent
+465,191,2026-12-31,Email,Promise to Pay,77360.98,2027-01-13,2027-01-06,Analyst A,Collection activity: Promise to Pay
+466,191,2026-12-31,Phone,Escalated,,,2027-01-03,Analyst B,Collection activity: Escalated
+467,191,2026-12-31,Portal,No Response,,,2027-01-13,Analyst D,Collection activity: No Response
+468,191,2026-12-31,Email,No Response,,,2027-01-12,Analyst D,Collection activity: No Response
+469,192,2026-12-31,Email,Promise to Pay,1020.23,2027-01-21,2027-01-03,Analyst C,Collection activity: Promise to Pay
+470,193,2026-12-31,Email,Dispute,,,2027-01-08,Analyst B,Collection activity: Dispute
+471,193,2026-12-31,Email,Promise to Pay,11821.03,2027-01-15,2027-01-12,Analyst C,Collection activity: Promise to Pay
+472,193,2026-12-31,Email,No Response,,,2027-01-14,Analyst C,Collection activity: No Response
+473,193,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst B,Collection activity: Reminder Sent
+474,194,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst D,Collection activity: Reminder Sent
+475,194,2026-12-31,Email,Promise to Pay,16563.56,2027-01-04,2027-01-04,Analyst C,Collection activity: Promise to Pay
+476,194,2026-12-31,Meeting,Dispute,,,2027-01-10,Analyst D,Collection activity: Dispute
+477,195,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst A,Collection activity: Reminder Sent
+478,195,2026-12-31,Email,Promise to Pay,6096.55,2027-01-22,2027-01-12,Analyst A,Collection activity: Promise to Pay
+479,195,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst C,Collection activity: Reminder Sent
+480,196,2026-12-31,Email,Promise to Pay,856.33,2027-01-25,2027-01-04,Analyst B,Collection activity: Promise to Pay
+481,196,2026-12-31,Phone,No Response,,,2027-01-12,Analyst C,Collection activity: No Response
+482,196,2026-12-31,Email,Payment Plan,1320.41,2027-01-22,2027-01-09,Analyst A,Collection activity: Payment Plan
+483,197,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst B,Collection activity: Reminder Sent
+484,198,2026-12-31,Email,Dispute,,,2027-01-03,Analyst D,Collection activity: Dispute
+485,198,2026-12-31,Email,Dispute,,,2027-01-03,Analyst C,Collection activity: Dispute
+486,198,2026-12-31,Email,Promise to Pay,18780.39,2027-01-17,2027-01-10,Analyst B,Collection activity: Promise to Pay
+487,198,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst B,Collection activity: Reminder Sent
+488,199,2026-12-31,Email,No Response,,,2027-01-04,Analyst B,Collection activity: No Response
+489,199,2026-12-31,Phone,Promise to Pay,327.01,2027-01-16,2027-01-14,Analyst C,Collection activity: Promise to Pay
+490,199,2026-12-31,Email,Payment Plan,287.67,2027-01-20,2027-01-12,Analyst C,Collection activity: Payment Plan
+491,199,2026-12-31,Meeting,Dispute,,,2027-01-12,Analyst D,Collection activity: Dispute
+492,200,2026-12-31,Email,Escalated,,,2027-01-10,Analyst A,Collection activity: Escalated
+493,200,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst A,Collection activity: Reminder Sent
+494,201,2026-12-31,Email,No Response,,,2027-01-04,Analyst A,Collection activity: No Response
+495,201,2026-12-31,Phone,Promise to Pay,6390.68,2027-01-07,2027-01-07,Analyst C,Collection activity: Promise to Pay
+496,201,2026-12-31,Portal,No Response,,,2027-01-07,Analyst D,Collection activity: No Response
+497,202,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst B,Collection activity: Reminder Sent
+498,203,2026-12-31,Meeting,Payment Plan,305.96,2027-01-03,2027-01-11,Analyst D,Collection activity: Payment Plan
+499,203,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst D,Collection activity: Reminder Sent
+500,203,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst C,Collection activity: Reminder Sent
+501,203,2026-12-31,Phone,Reminder Sent,,,2027-01-12,Analyst C,Collection activity: Reminder Sent
+502,204,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst B,Collection activity: Reminder Sent
+503,204,2026-12-31,Phone,Payment Plan,1540.34,2027-01-15,2027-01-11,Analyst D,Collection activity: Payment Plan
+504,204,2026-12-31,Phone,No Response,,,2027-01-12,Analyst A,Collection activity: No Response
+505,204,2026-12-31,Meeting,Reminder Sent,,,2027-01-08,Analyst C,Collection activity: Reminder Sent
+506,205,2026-12-31,Phone,Payment Plan,2719.04,2027-01-13,2027-01-11,Analyst D,Collection activity: Payment Plan
+507,206,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst D,Collection activity: Reminder Sent
+508,207,2026-12-31,Email,No Response,,,2027-01-13,Analyst B,Collection activity: No Response
+509,207,2026-12-31,Email,Promise to Pay,65.73,2027-01-30,2027-01-03,Analyst B,Collection activity: Promise to Pay
+510,207,2026-12-31,Email,No Response,,,2027-01-07,Analyst C,Collection activity: No Response
+511,208,2026-12-31,Phone,No Response,,,2027-01-11,Analyst C,Collection activity: No Response
+512,208,2026-12-31,Email,Dispute,,,2027-01-09,Analyst A,Collection activity: Dispute
+513,209,2026-12-31,Email,No Response,,,2027-01-09,Analyst C,Collection activity: No Response
+514,209,2026-12-31,Email,Promise to Pay,492.84,2027-01-25,2027-01-11,Analyst D,Collection activity: Promise to Pay
+515,210,2026-12-31,Meeting,Dispute,,,2027-01-09,Analyst C,Collection activity: Dispute
+516,210,2026-12-31,Phone,Reminder Sent,,,2027-01-11,Analyst B,Collection activity: Reminder Sent
+517,210,2026-12-31,Portal,Promise to Pay,3403.06,2027-01-04,2027-01-06,Analyst A,Collection activity: Promise to Pay
+518,211,2026-12-31,Email,Escalated,,,2027-01-05,Analyst D,Collection activity: Escalated
+519,212,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst A,Collection activity: Reminder Sent
+520,212,2026-12-31,Meeting,Reminder Sent,,,2027-01-12,Analyst D,Collection activity: Reminder Sent
+521,212,2026-12-31,Email,Pending Suspension,,,2027-01-10,Analyst A,Collection activity: Pending Suspension
+522,213,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst C,Collection activity: Reminder Sent
+523,213,2026-12-31,Portal,Reminder Sent,,,2027-01-03,Analyst A,Collection activity: Reminder Sent
+524,213,2026-12-31,Email,No Response,,,2027-01-08,Analyst B,Collection activity: No Response
+525,214,2026-12-31,Email,Escalated,,,2027-01-05,Analyst C,Collection activity: Escalated
+526,214,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst C,Collection activity: Reminder Sent
+527,214,2026-12-31,Email,Payment Plan,3272.78,2027-01-16,2027-01-10,Analyst A,Collection activity: Payment Plan
+528,215,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst D,Collection activity: Reminder Sent
+529,215,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst A,Collection activity: Reminder Sent
+530,215,2026-12-31,Email,Promise to Pay,6024.21,2027-01-06,2027-01-05,Analyst A,Collection activity: Promise to Pay
+531,215,2026-12-31,Email,No Response,,,2027-01-08,Analyst A,Collection activity: No Response
+532,216,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst D,Collection activity: Reminder Sent
+533,217,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst B,Collection activity: Reminder Sent
+534,217,2026-12-31,Email,No Response,,,2027-01-05,Analyst B,Collection activity: No Response
+535,218,2026-12-31,Email,Escalated,,,2027-01-07,Analyst B,Collection activity: Escalated
+536,218,2026-12-31,Email,Payment Plan,488.77,2027-01-04,2027-01-12,Analyst D,Collection activity: Payment Plan
+537,218,2026-12-31,Email,Promise to Pay,322.58,2027-01-29,2027-01-06,Analyst B,Collection activity: Promise to Pay
+538,219,2026-12-31,Email,Dispute,,,2027-01-09,Analyst C,Collection activity: Dispute
+539,219,2026-12-31,Portal,Pending Suspension,,,2027-01-08,Analyst A,Collection activity: Pending Suspension
+540,220,2026-12-31,Phone,Promise to Pay,8587.18,2027-01-18,2027-01-07,Analyst C,Collection activity: Promise to Pay
+541,221,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst D,Collection activity: Reminder Sent
+542,221,2026-12-31,Email,Promise to Pay,2597.68,2027-01-19,2027-01-14,Analyst B,Collection activity: Promise to Pay
+543,222,2026-12-31,Phone,No Response,,,2027-01-14,Analyst D,Collection activity: No Response
+544,222,2026-12-31,Email,No Response,,,2027-01-10,Analyst C,Collection activity: No Response
+545,222,2026-12-31,Email,Dispute,,,2027-01-09,Analyst A,Collection activity: Dispute
+546,222,2026-12-31,Email,Dispute,,,2027-01-13,Analyst A,Collection activity: Dispute
+547,223,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst A,Collection activity: Reminder Sent
+548,224,2026-12-31,Phone,Escalated,,,2027-01-04,Analyst D,Collection activity: Escalated
+549,224,2026-12-31,Email,Promise to Pay,122733.54,2027-01-25,2027-01-13,Analyst B,Collection activity: Promise to Pay
+550,224,2026-12-31,Meeting,Promise to Pay,128322.14,2027-01-12,2027-01-08,Analyst A,Collection activity: Promise to Pay
+551,225,2026-12-31,Email,Promise to Pay,364.57,2027-01-17,2027-01-08,Analyst C,Collection activity: Promise to Pay
+552,225,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst C,Collection activity: Reminder Sent
+553,225,2026-12-31,Meeting,Payment Plan,553.48,2027-01-26,2027-01-07,Analyst D,Collection activity: Payment Plan
+554,225,2026-12-31,Email,No Response,,,2027-01-13,Analyst B,Collection activity: No Response
+555,226,2026-12-31,Email,Promise to Pay,199450.85,2027-01-10,2027-01-05,Analyst A,Collection activity: Promise to Pay
+556,226,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst A,Collection activity: Reminder Sent
+557,226,2026-12-31,Email,Escalated,,,2027-01-10,Analyst B,Collection activity: Escalated
+558,226,2026-12-31,Email,Promise to Pay,82671.8,2027-01-16,2027-01-07,Analyst C,Collection activity: Promise to Pay
+559,227,2026-12-31,Phone,Promise to Pay,311.08,2027-01-08,2027-01-10,Analyst B,Collection activity: Promise to Pay
+560,227,2026-12-31,Email,No Response,,,2027-01-11,Analyst B,Collection activity: No Response
+561,228,2026-12-31,Email,No Response,,,2027-01-08,Analyst B,Collection activity: No Response
+562,228,2026-12-31,Phone,No Response,,,2027-01-13,Analyst B,Collection activity: No Response
+563,229,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst B,Collection activity: Reminder Sent
+564,229,2026-12-31,Meeting,Promise to Pay,30157.04,2027-01-19,2027-01-04,Analyst B,Collection activity: Promise to Pay
+565,229,2026-12-31,Email,Promise to Pay,51393.06,2027-01-12,2027-01-12,Analyst D,Collection activity: Promise to Pay
+566,230,2026-12-31,Phone,Dispute,,,2027-01-05,Analyst C,Collection activity: Dispute
+567,231,2026-12-31,Phone,Pending Suspension,,,2027-01-06,Analyst C,Collection activity: Pending Suspension
+568,231,2026-12-31,Phone,No Response,,,2027-01-06,Analyst A,Collection activity: No Response
+569,231,2026-12-31,Meeting,No Response,,,2027-01-14,Analyst D,Collection activity: No Response
+570,232,2026-12-31,Phone,No Response,,,2027-01-09,Analyst A,Collection activity: No Response
+571,232,2026-12-31,Phone,Reminder Sent,,,2027-01-05,Analyst A,Collection activity: Reminder Sent
+572,233,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst A,Collection activity: Reminder Sent
+573,233,2026-12-31,Meeting,No Response,,,2027-01-06,Analyst D,Collection activity: No Response
+574,234,2026-12-31,Email,Promise to Pay,516.73,2027-01-15,2027-01-13,Analyst C,Collection activity: Promise to Pay
+575,234,2026-12-31,Email,Payment Plan,894.49,2027-01-20,2027-01-12,Analyst C,Collection activity: Payment Plan
+576,234,2026-12-31,Phone,Reminder Sent,,,2027-01-11,Analyst B,Collection activity: Reminder Sent
+577,235,2026-12-31,Email,Reminder Sent,,,2027-01-08,Analyst A,Collection activity: Reminder Sent
+578,235,2026-12-31,Portal,No Response,,,2027-01-12,Analyst A,Collection activity: No Response
+579,236,2026-12-31,Phone,Payment Plan,3982.06,2027-01-19,2027-01-11,Analyst A,Collection activity: Payment Plan
+580,236,2026-12-31,Phone,No Response,,,2027-01-08,Analyst A,Collection activity: No Response
+581,237,2026-12-31,Phone,Promise to Pay,1415.49,2027-01-19,2027-01-05,Analyst B,Collection activity: Promise to Pay
+582,237,2026-12-31,Phone,Promise to Pay,1775.34,2027-01-04,2027-01-08,Analyst C,Collection activity: Promise to Pay
+583,237,2026-12-31,Email,No Response,,,2027-01-05,Analyst A,Collection activity: No Response
+584,237,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst D,Collection activity: Reminder Sent
+585,238,2026-12-31,Phone,Reminder Sent,,,2027-01-13,Analyst A,Collection activity: Reminder Sent
+586,238,2026-12-31,Phone,No Response,,,2027-01-10,Analyst B,Collection activity: No Response
+587,238,2026-12-31,Email,No Response,,,2027-01-14,Analyst B,Collection activity: No Response
+588,238,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst B,Collection activity: Reminder Sent
+589,239,2026-12-31,Email,Dispute,,,2027-01-06,Analyst C,Collection activity: Dispute
+590,240,2026-12-31,Email,Payment Plan,683.72,2027-01-27,2027-01-08,Analyst B,Collection activity: Payment Plan
+591,240,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst C,Collection activity: Reminder Sent
+592,240,2026-12-31,Email,Promise to Pay,837.4,2027-01-20,2027-01-13,Analyst C,Collection activity: Promise to Pay
+593,240,2026-12-31,Email,Promise to Pay,1480.85,2027-01-29,2027-01-06,Analyst A,Collection activity: Promise to Pay
+594,241,2026-12-31,Phone,Reminder Sent,,,2027-01-13,Analyst D,Collection activity: Reminder Sent
+595,241,2026-12-31,Phone,Dispute,,,2027-01-05,Analyst D,Collection activity: Dispute
+596,241,2026-12-31,Email,No Response,,,2027-01-11,Analyst A,Collection activity: No Response
+597,241,2026-12-31,Email,Dispute,,,2027-01-10,Analyst B,Collection activity: Dispute
+598,242,2026-12-31,Email,Promise to Pay,3539.29,2027-01-07,2027-01-04,Analyst B,Collection activity: Promise to Pay
+599,242,2026-12-31,Phone,No Response,,,2027-01-11,Analyst D,Collection activity: No Response
+600,242,2026-12-31,Email,No Response,,,2027-01-04,Analyst B,Collection activity: No Response
+601,243,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst A,Collection activity: Reminder Sent
+602,243,2026-12-31,Email,Dispute,,,2027-01-12,Analyst C,Collection activity: Dispute
+603,243,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst A,Collection activity: Reminder Sent
+604,243,2026-12-31,Email,Promise to Pay,8032.52,2027-01-14,2027-01-07,Analyst D,Collection activity: Promise to Pay
+605,244,2026-12-31,Email,No Response,,,2027-01-07,Analyst D,Collection activity: No Response
+606,244,2026-12-31,Email,Dispute,,,2027-01-04,Analyst D,Collection activity: Dispute
+607,244,2026-12-31,Meeting,Reminder Sent,,,2027-01-04,Analyst B,Collection activity: Reminder Sent
+608,245,2026-12-31,Email,Dispute,,,2027-01-13,Analyst D,Collection activity: Dispute
+609,245,2026-12-31,Email,Escalated,,,2027-01-09,Analyst C,Collection activity: Escalated
+610,245,2026-12-31,Email,Promise to Pay,7022.29,2027-01-14,2027-01-14,Analyst C,Collection activity: Promise to Pay
+611,245,2026-12-31,Email,Pending Suspension,,,2027-01-12,Analyst D,Collection activity: Pending Suspension
+612,246,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst B,Collection activity: Reminder Sent
+613,246,2026-12-31,Email,Promise to Pay,15655.35,2027-01-15,2027-01-04,Analyst C,Collection activity: Promise to Pay
+614,246,2026-12-31,Email,Promise to Pay,18808.82,2027-01-13,2027-01-14,Analyst C,Collection activity: Promise to Pay
+615,247,2026-12-31,Portal,Pending Suspension,,,2027-01-07,Analyst D,Collection activity: Pending Suspension
+616,247,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst B,Collection activity: Reminder Sent
+617,247,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst A,Collection activity: Reminder Sent
+618,248,2026-12-31,Email,Payment Plan,1384.16,2027-01-19,2027-01-04,Analyst D,Collection activity: Payment Plan
+619,248,2026-12-31,Email,Payment Plan,1375.58,2027-01-24,2027-01-03,Analyst D,Collection activity: Payment Plan
+620,248,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst B,Collection activity: Reminder Sent
+621,249,2026-12-31,Meeting,Dispute,,,2027-01-11,Analyst C,Collection activity: Dispute
+622,249,2026-12-31,Email,Dispute,,,2027-01-11,Analyst D,Collection activity: Dispute
+623,250,2026-12-31,Phone,Pending Suspension,,,2027-01-07,Analyst D,Collection activity: Pending Suspension
+624,250,2026-12-31,Phone,No Response,,,2027-01-07,Analyst B,Collection activity: No Response
+625,250,2026-12-31,Meeting,Promise to Pay,464.64,2027-01-29,2027-01-13,Analyst B,Collection activity: Promise to Pay
+626,250,2026-12-31,Email,Promise to Pay,196.82,2027-01-28,2027-01-12,Analyst A,Collection activity: Promise to Pay
+627,251,2026-12-31,Email,Dispute,,,2027-01-04,Analyst D,Collection activity: Dispute
+628,251,2026-12-31,Email,Promise to Pay,2646.11,2027-01-16,2027-01-12,Analyst A,Collection activity: Promise to Pay
+629,252,2026-12-31,Phone,Promise to Pay,4745.17,2027-01-06,2027-01-06,Analyst B,Collection activity: Promise to Pay
+630,252,2026-12-31,Email,Promise to Pay,3922.87,2027-01-10,2027-01-12,Analyst A,Collection activity: Promise to Pay
+631,253,2026-12-31,Email,No Response,,,2027-01-08,Analyst C,Collection activity: No Response
+632,253,2026-12-31,Email,Promise to Pay,179.97,2027-01-19,2027-01-14,Analyst C,Collection activity: Promise to Pay
+633,253,2026-12-31,Email,Payment Plan,102.66,2027-01-16,2027-01-11,Analyst D,Collection activity: Payment Plan
+634,255,2026-12-31,Email,Escalated,,,2027-01-12,Analyst A,Collection activity: Escalated
+635,256,2026-12-31,Email,Dispute,,,2027-01-08,Analyst B,Collection activity: Dispute
+636,256,2026-12-31,Email,Pending Suspension,,,2027-01-06,Analyst C,Collection activity: Pending Suspension
+637,256,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst C,Collection activity: Reminder Sent
+638,257,2026-12-31,Portal,Promise to Pay,2579.29,2027-01-15,2027-01-05,Analyst A,Collection activity: Promise to Pay
+639,257,2026-12-31,Email,No Response,,,2027-01-05,Analyst D,Collection activity: No Response
+640,257,2026-12-31,Email,Payment Plan,8193.87,2027-01-14,2027-01-03,Analyst D,Collection activity: Payment Plan
+641,258,2026-12-31,Phone,Payment Plan,4647.5,2027-01-17,2027-01-03,Analyst C,Collection activity: Payment Plan
+642,258,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst D,Collection activity: Reminder Sent
+643,258,2026-12-31,Email,Promise to Pay,6713.89,2027-01-22,2027-01-14,Analyst B,Collection activity: Promise to Pay
+644,259,2026-12-31,Email,No Response,,,2027-01-09,Analyst D,Collection activity: No Response
+645,260,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst A,Collection activity: Reminder Sent
+646,260,2026-12-31,Meeting,Reminder Sent,,,2027-01-09,Analyst B,Collection activity: Reminder Sent
+647,261,2026-12-31,Portal,Reminder Sent,,,2027-01-11,Analyst A,Collection activity: Reminder Sent
+648,261,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst A,Collection activity: Reminder Sent
+649,261,2026-12-31,Email,Promise to Pay,5805.0,2027-01-11,2027-01-14,Analyst D,Collection activity: Promise to Pay
+650,262,2026-12-31,Email,No Response,,,2027-01-04,Analyst D,Collection activity: No Response
+651,262,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst D,Collection activity: Reminder Sent
+652,263,2026-12-31,Email,Payment Plan,397.94,2027-01-08,2027-01-09,Analyst A,Collection activity: Payment Plan
+653,263,2026-12-31,Email,Escalated,,,2027-01-03,Analyst A,Collection activity: Escalated
+654,264,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst D,Collection activity: Reminder Sent
+655,264,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst A,Collection activity: Reminder Sent
+656,264,2026-12-31,Email,No Response,,,2027-01-08,Analyst A,Collection activity: No Response
+657,264,2026-12-31,Email,No Response,,,2027-01-11,Analyst C,Collection activity: No Response
+658,265,2026-12-31,Email,No Response,,,2027-01-06,Analyst C,Collection activity: No Response
+659,265,2026-12-31,Phone,Reminder Sent,,,2027-01-10,Analyst A,Collection activity: Reminder Sent
+660,266,2026-12-31,Email,No Response,,,2027-01-03,Analyst C,Collection activity: No Response
+661,267,2026-12-31,Portal,Promise to Pay,303.99,2027-01-04,2027-01-03,Analyst D,Collection activity: Promise to Pay
+662,267,2026-12-31,Email,Dispute,,,2027-01-13,Analyst C,Collection activity: Dispute
+663,267,2026-12-31,Email,No Response,,,2027-01-04,Analyst D,Collection activity: No Response
+664,268,2026-12-31,Portal,Reminder Sent,,,2027-01-14,Analyst C,Collection activity: Reminder Sent
+665,268,2026-12-31,Email,Dispute,,,2027-01-13,Analyst C,Collection activity: Dispute
+666,268,2026-12-31,Email,Payment Plan,96.55,2027-01-14,2027-01-05,Analyst C,Collection activity: Payment Plan
+667,269,2026-12-31,Phone,Payment Plan,1376.88,2027-01-10,2027-01-05,Analyst A,Collection activity: Payment Plan
+668,269,2026-12-31,Email,Promise to Pay,1513.84,2027-01-26,2027-01-06,Analyst A,Collection activity: Promise to Pay
+669,270,2026-12-31,Email,Payment Plan,3878.29,2027-01-03,2027-01-13,Analyst A,Collection activity: Payment Plan
+670,270,2026-12-31,Email,Payment Plan,6492.03,2027-01-13,2027-01-05,Analyst B,Collection activity: Payment Plan
+671,270,2026-12-31,Meeting,No Response,,,2027-01-07,Analyst D,Collection activity: No Response
+672,270,2026-12-31,Phone,Payment Plan,6102.77,2027-01-24,2027-01-10,Analyst A,Collection activity: Payment Plan
+673,271,2026-12-31,Email,No Response,,,2027-01-09,Analyst D,Collection activity: No Response
+674,271,2026-12-31,Email,Dispute,,,2027-01-03,Analyst C,Collection activity: Dispute
+675,272,2026-12-31,Email,Escalated,,,2027-01-03,Analyst A,Collection activity: Escalated
+676,272,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst C,Collection activity: Reminder Sent
+677,273,2026-12-31,Phone,Payment Plan,10566.85,2027-01-30,2027-01-12,Analyst B,Collection activity: Payment Plan
+678,274,2026-12-31,Email,Promise to Pay,859.38,2027-01-28,2027-01-09,Analyst C,Collection activity: Promise to Pay
+679,274,2026-12-31,Phone,Reminder Sent,,,2027-01-10,Analyst A,Collection activity: Reminder Sent
+680,275,2026-12-31,Email,No Response,,,2027-01-05,Analyst A,Collection activity: No Response
+681,276,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst A,Collection activity: Reminder Sent
+682,276,2026-12-31,Email,Promise to Pay,1508.59,2027-01-27,2027-01-05,Analyst A,Collection activity: Promise to Pay
+683,277,2026-12-31,Phone,No Response,,,2027-01-06,Analyst A,Collection activity: No Response
+684,277,2026-12-31,Email,Reminder Sent,,,2027-01-08,Analyst C,Collection activity: Reminder Sent
+685,278,2026-12-31,Phone,Promise to Pay,203.96,2027-01-12,2027-01-09,Analyst B,Collection activity: Promise to Pay
+686,278,2026-12-31,Email,Escalated,,,2027-01-11,Analyst C,Collection activity: Escalated
+687,278,2026-12-31,Email,Promise to Pay,600.26,2027-01-04,2027-01-03,Analyst D,Collection activity: Promise to Pay
+688,278,2026-12-31,Meeting,Promise to Pay,184.98,2027-01-09,2027-01-05,Analyst C,Collection activity: Promise to Pay
+689,279,2026-12-31,Email,Promise to Pay,18835.76,2027-01-03,2027-01-11,Analyst D,Collection activity: Promise to Pay
+690,279,2026-12-31,Email,Promise to Pay,32644.7,2027-01-30,2027-01-06,Analyst B,Collection activity: Promise to Pay
+691,280,2026-12-31,Phone,Promise to Pay,9753.75,2027-01-04,2027-01-11,Analyst C,Collection activity: Promise to Pay
+692,280,2026-12-31,Meeting,No Response,,,2027-01-10,Analyst B,Collection activity: No Response
+693,280,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst D,Collection activity: Reminder Sent
+694,281,2026-12-31,Email,Payment Plan,306.22,2027-01-28,2027-01-11,Analyst A,Collection activity: Payment Plan
+695,282,2026-12-31,Email,Promise to Pay,1406.92,2027-01-03,2027-01-12,Analyst D,Collection activity: Promise to Pay
+696,282,2026-12-31,Email,Promise to Pay,1493.17,2027-01-28,2027-01-06,Analyst B,Collection activity: Promise to Pay
+697,282,2026-12-31,Email,No Response,,,2027-01-09,Analyst A,Collection activity: No Response
+698,282,2026-12-31,Email,Promise to Pay,1211.68,2027-01-26,2027-01-13,Analyst A,Collection activity: Promise to Pay
+699,283,2026-12-31,Phone,Dispute,,,2027-01-03,Analyst D,Collection activity: Dispute
+700,284,2026-12-31,Email,Dispute,,,2027-01-13,Analyst C,Collection activity: Dispute
+701,285,2026-12-31,Email,Payment Plan,5206.46,2027-01-30,2027-01-04,Analyst D,Collection activity: Payment Plan
+702,285,2026-12-31,Phone,Reminder Sent,,,2027-01-09,Analyst B,Collection activity: Reminder Sent
+703,285,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst B,Collection activity: Reminder Sent
+704,286,2026-12-31,Email,Pending Suspension,,,2027-01-09,Analyst A,Collection activity: Pending Suspension
+705,286,2026-12-31,Email,Dispute,,,2027-01-06,Analyst B,Collection activity: Dispute
+706,286,2026-12-31,Meeting,Promise to Pay,3899.55,2027-01-06,2027-01-08,Analyst C,Collection activity: Promise to Pay
+707,287,2026-12-31,Phone,Pending Suspension,,,2027-01-05,Analyst C,Collection activity: Pending Suspension
+708,288,2026-12-31,Phone,Reminder Sent,,,2027-01-14,Analyst C,Collection activity: Reminder Sent
+709,288,2026-12-31,Phone,Payment Plan,449.83,2027-01-24,2027-01-06,Analyst A,Collection activity: Payment Plan
+710,288,2026-12-31,Meeting,Reminder Sent,,,2027-01-11,Analyst B,Collection activity: Reminder Sent
+711,288,2026-12-31,Email,Promise to Pay,708.12,2027-01-23,2027-01-07,Analyst D,Collection activity: Promise to Pay
+712,289,2026-12-31,Email,No Response,,,2027-01-05,Analyst A,Collection activity: No Response
+713,289,2026-12-31,Email,Pending Suspension,,,2027-01-07,Analyst C,Collection activity: Pending Suspension
+714,289,2026-12-31,Email,Pending Suspension,,,2027-01-12,Analyst C,Collection activity: Pending Suspension
+715,290,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst D,Collection activity: Reminder Sent
+716,290,2026-12-31,Email,No Response,,,2027-01-13,Analyst C,Collection activity: No Response
+717,290,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst C,Collection activity: Reminder Sent
+718,290,2026-12-31,Email,No Response,,,2027-01-11,Analyst C,Collection activity: No Response
+719,291,2026-12-31,Meeting,Dispute,,,2027-01-04,Analyst D,Collection activity: Dispute
+720,291,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst C,Collection activity: Reminder Sent
+721,292,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst A,Collection activity: Reminder Sent
+722,292,2026-12-31,Phone,No Response,,,2027-01-04,Analyst B,Collection activity: No Response
+723,293,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst B,Collection activity: Reminder Sent
+724,293,2026-12-31,Email,No Response,,,2027-01-04,Analyst B,Collection activity: No Response
+725,293,2026-12-31,Phone,No Response,,,2027-01-10,Analyst C,Collection activity: No Response
+726,293,2026-12-31,Email,Promise to Pay,52754.18,2027-01-12,2027-01-05,Analyst D,Collection activity: Promise to Pay
+727,294,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst D,Collection activity: Reminder Sent
+728,295,2026-12-31,Email,Dispute,,,2027-01-14,Analyst D,Collection activity: Dispute
+729,295,2026-12-31,Email,Promise to Pay,2618.33,2027-01-21,2027-01-13,Analyst D,Collection activity: Promise to Pay
+730,296,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst A,Collection activity: Reminder Sent
+731,296,2026-12-31,Email,Pending Suspension,,,2027-01-12,Analyst B,Collection activity: Pending Suspension
+732,296,2026-12-31,Email,No Response,,,2027-01-08,Analyst A,Collection activity: No Response
+733,296,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst A,Collection activity: Reminder Sent
+734,297,2026-12-31,Email,Dispute,,,2027-01-03,Analyst B,Collection activity: Dispute
+735,297,2026-12-31,Phone,No Response,,,2027-01-13,Analyst B,Collection activity: No Response
+736,298,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst C,Collection activity: Reminder Sent
+737,299,2026-12-31,Email,No Response,,,2027-01-10,Analyst A,Collection activity: No Response
+738,299,2026-12-31,Phone,Promise to Pay,14041.62,2027-01-14,2027-01-13,Analyst C,Collection activity: Promise to Pay
+739,299,2026-12-31,Portal,No Response,,,2027-01-06,Analyst C,Collection activity: No Response
+740,299,2026-12-31,Email,Payment Plan,7082.76,2027-01-15,2027-01-05,Analyst D,Collection activity: Payment Plan
+741,300,2026-12-31,Email,Promise to Pay,10086.76,2027-01-12,2027-01-06,Analyst C,Collection activity: Promise to Pay
+742,300,2026-12-31,Portal,No Response,,,2027-01-09,Analyst A,Collection activity: No Response
+743,300,2026-12-31,Email,No Response,,,2027-01-11,Analyst C,Collection activity: No Response
+744,300,2026-12-31,Email,No Response,,,2027-01-10,Analyst C,Collection activity: No Response

@@ -1,0 +1,4 @@
+﻿segment,customer_count,total_ar,overdue_ar,overdue_90_plus,current_ar,ar_percentage,overdue_rate
+Enterprise,26,4321047.77,2514075.71,2112201.37,1806972.06,57.64,58.18
+Mid-Market,89,2389738.84,1735933.21,1149283.57,653805.63,31.88,72.64
+SMB,185,785780.40,664018.22,477428.89,121762.18,10.48,84.50

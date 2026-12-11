@@ -1,0 +1,295 @@
+﻿customer_id,customer_name,segment,industry,total_ar,overdue_ar,overdue_90_plus,risk_score,risk_category,last_contact_date,contact_method,collection_status,promised_amount,promised_payment_date,next_follow_up_date,assigned_analyst,collection_priority
+191,Company 0191,Enterprise,Technology,106574.38,97364.52,97364.52,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-12,Analyst D,P1 - Immediate Action
+158,Company 0158,Mid-Market,Finance,75007.48,75007.48,26050.50,85,Critical Risk,2026-12-31,Email,No Response,,,2027-01-07,Analyst D,P1 - Immediate Action
+13,Company 0013,Mid-Market,Education,72384.45,64480.75,62110.15,100,Critical Risk,2026-12-31,Phone,No Response,,,2027-01-07,Analyst A,P1 - Immediate Action
+186,Company 0186,Mid-Market,Manufacturing,65621.89,55306.41,53060.86,100,Critical Risk,2026-12-31,Email,No Response,,,2027-01-09,Analyst B,P1 - Immediate Action
+180,Company 0180,Mid-Market,Education,52393.89,52393.89,23890.93,85,Critical Risk,2026-12-31,Meeting,No Response,,,2027-01-06,Analyst A,P1 - Immediate Action
+235,Company 0235,Enterprise,Education,32874.37,32874.37,32874.37,80,Critical Risk,2026-12-31,Portal,No Response,,,2027-01-12,Analyst A,P1 - Immediate Action
+264,Company 0264,SMB,Education,16284.35,15576.31,15576.31,100,Critical Risk,2026-12-31,Email,No Response,,,2027-01-11,Analyst C,P1 - Immediate Action
+60,Company 0060,SMB,Finance,19532.83,14849.56,14489.45,100,Critical Risk,2026-12-31,Phone,No Response,,,2027-01-11,Analyst B,P1 - Immediate Action
+300,Company 0300,Mid-Market,Manufacturing,14795.37,14795.37,14795.37,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-10,Analyst C,P1 - Immediate Action
+151,Company 0151,Mid-Market,Professional Services,14557.00,14557.00,11905.37,80,Critical Risk,2026-12-31,Phone,Pending Suspension,,,2027-01-08,Analyst A,P1 - Immediate Action
+33,Company 0033,SMB,Retail,9967.68,9967.68,9562.38,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-05,Analyst C,P1 - Immediate Action
+289,Company 0289,SMB,Technology,9927.37,9927.37,7382.78,80,Critical Risk,2026-12-31,Email,Pending Suspension,,,2027-01-12,Analyst C,P1 - Immediate Action
+59,Company 0059,SMB,Technology,9456.17,9456.17,9241.08,80,Critical Risk,2026-12-31,Phone,No Response,,,2027-01-07,Analyst C,P1 - Immediate Action
+139,Company 0139,Mid-Market,Education,8024.02,8024.02,6401.97,80,Critical Risk,2026-12-31,Email,Pending Suspension,,,2027-01-09,Analyst A,P1 - Immediate Action
+102,Company 0102,Mid-Market,Manufacturing,9924.57,7596.11,5887.71,80,Critical Risk,2026-12-31,Meeting,No Response,,,2027-01-09,Analyst B,P1 - Immediate Action
+165,Company 0165,SMB,Finance,6020.95,6020.95,5711.03,85,Critical Risk,2026-12-31,Meeting,No Response,,,2027-01-04,Analyst B,P1 - Immediate Action
+38,Company 0038,SMB,Finance,5879.16,5879.16,5879.16,80,Critical Risk,2026-12-31,Email,Pending Suspension,,,2027-01-03,Analyst C,P1 - Immediate Action
+172,Company 0172,SMB,Professional Services,6010.30,5868.02,5360.04,85,Critical Risk,2026-12-31,Email,No Response,,,2027-01-08,Analyst D,P1 - Immediate Action
+266,Company 0266,SMB,Manufacturing,5385.10,4648.94,4218.18,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-03,Analyst C,P1 - Immediate Action
+85,Company 0085,SMB,Healthcare,4778.24,4105.51,3322.00,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-03,Analyst C,P1 - Immediate Action
+88,Company 0088,SMB,Manufacturing,4041.44,4041.44,3665.53,80,Critical Risk,2026-12-31,Portal,No Response,,,2027-01-07,Analyst A,P1 - Immediate Action
+135,Company 0135,SMB,Healthcare,3982.63,3982.63,3982.63,80,Critical Risk,2026-12-31,Portal,No Response,,,2027-01-05,Analyst B,P1 - Immediate Action
+22,Company 0022,SMB,Retail,3147.37,3147.37,3147.37,80,Critical Risk,2026-12-31,Meeting,No Response,,,2027-01-06,Analyst B,P1 - Immediate Action
+290,Company 0290,SMB,Healthcare,3144.17,3144.17,2248.87,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-11,Analyst C,P1 - Immediate Action
+90,Company 0090,SMB,Education,2671.09,2671.09,1980.94,80,Critical Risk,2026-12-31,Phone,No Response,,,2027-01-11,Analyst A,P1 - Immediate Action
+213,Company 0213,SMB,Manufacturing,2481.01,2481.01,1726.94,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-08,Analyst B,P1 - Immediate Action
+84,Company 0084,SMB,Professional Services,2284.43,2284.43,1414.74,80,Critical Risk,2026-12-31,Phone,No Response,,,2027-01-11,Analyst C,P1 - Immediate Action
+217,Company 0217,SMB,Technology,2225.34,2225.34,1403.08,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-05,Analyst B,P1 - Immediate Action
+161,Company 0161,SMB,Healthcare,1936.57,1936.57,1256.27,80,Critical Risk,2026-12-31,Phone,No Response,,,2027-01-10,Analyst A,P1 - Immediate Action
+69,Company 0069,SMB,Professional Services,1653.92,1653.92,1511.28,80,Critical Risk,2026-12-31,Portal,No Response,,,2027-01-04,Analyst C,P1 - Immediate Action
+159,Company 0159,Mid-Market,Technology,1564.47,1564.47,1564.47,80,Critical Risk,2026-12-31,Email,Pending Suspension,,,2027-01-07,Analyst D,P1 - Immediate Action
+108,Company 0108,SMB,Manufacturing,1548.18,1548.18,1414.00,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-09,Analyst A,P1 - Immediate Action
+99,Company 0099,SMB,Technology,1345.87,1345.87,1345.87,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-13,Analyst D,P1 - Immediate Action
+167,Company 0167,Mid-Market,Manufacturing,1155.21,1155.21,1155.21,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-14,Analyst B,P1 - Immediate Action
+231,Company 0231,SMB,Healthcare,1446.08,1155.13,795.40,80,Critical Risk,2026-12-31,Meeting,No Response,,,2027-01-14,Analyst D,P1 - Immediate Action
+26,Company 0026,SMB,Healthcare,1105.05,1105.05,1105.05,80,Critical Risk,2026-12-31,Email,Pending Suspension,,,2027-01-12,Analyst D,P1 - Immediate Action
+225,Company 0225,SMB,Manufacturing,831.94,831.94,470.52,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-13,Analyst B,P1 - Immediate Action
+287,Company 0287,SMB,Technology,731.28,731.28,731.28,80,Critical Risk,2026-12-31,Phone,Pending Suspension,,,2027-01-05,Analyst C,P1 - Immediate Action
+227,Company 0227,SMB,Manufacturing,696.04,696.04,696.04,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-11,Analyst B,P1 - Immediate Action
+207,Company 0207,SMB,Retail,120.93,120.93,120.93,80,Critical Risk,2026-12-31,Email,No Response,,,2027-01-07,Analyst C,P1 - Immediate Action
+137,Company 0137,Enterprise,Education,682397.26,449156.54,264455.89,70,High Risk,2026-12-31,Email,Escalated,,,2027-01-08,Analyst A,P2 - High Priority
+143,Company 0143,Enterprise,Manufacturing,268675.61,244295.77,231311.32,85,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst B,P2 - High Priority
+226,Company 0226,Enterprise,Technology,211822.45,203315.21,167795.26,90,Critical Risk,2026-12-31,Email,Promise to Pay,82671.80,2027-01-16,2027-01-07,Analyst C,P2 - High Priority
+12,Company 0012,Enterprise,Retail,182950.10,158981.96,158981.96,85,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst D,P2 - High Priority
+110,Company 0110,Enterprise,Retail,552798.63,151041.72,151041.72,55,High Risk,2026-12-31,Phone,No Response,,,2027-01-04,Analyst D,P2 - High Priority
+224,Company 0224,Enterprise,Manufacturing,173026.41,134761.14,134761.14,85,Critical Risk,2026-12-31,Meeting,Promise to Pay,128322.14,2027-01-12,2027-01-08,Analyst A,P2 - High Priority
+293,Company 0293,Enterprise,Retail,121306.68,104141.22,104141.22,80,Critical Risk,2026-12-31,Email,Promise to Pay,52754.18,2027-01-12,2027-01-05,Analyst D,P2 - High Priority
+104,Company 0104,Enterprise,Healthcare,352174.09,101768.21,101768.21,55,High Risk,2026-12-31,Meeting,Payment Plan,83699.93,2027-01-29,2027-01-09,Analyst C,P2 - High Priority
+265,Company 0265,Enterprise,Education,191823.28,98194.64,98194.64,85,Critical Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-10,Analyst A,P2 - High Priority
+6,Company 0006,Enterprise,Retail,94998.69,94998.69,77741.17,80,Critical Risk,2026-12-31,Meeting,Dispute,,,2027-01-04,Analyst B,P2 - High Priority
+170,Company 0170,Enterprise,Finance,200052.86,91189.31,91189.31,55,High Risk,2026-12-31,Email,Dispute,,,2027-01-04,Analyst C,P2 - High Priority
+202,Company 0202,Enterprise,Finance,107386.42,89038.74,64085.39,90,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst B,P2 - High Priority
+233,Company 0233,Enterprise,Retail,91473.35,77379.58,33786.73,65,High Risk,2026-12-31,Meeting,No Response,,,2027-01-06,Analyst D,P2 - High Priority
+100,Company 0100,Enterprise,Technology,82419.67,65584.92,20557.48,50,High Risk,2026-12-31,Email,Escalated,,,2027-01-11,Analyst B,P2 - High Priority
+291,Company 0291,Mid-Market,Technology,65908.34,64279.30,49149.34,100,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst C,P2 - High Priority
+1,Company 0001,Mid-Market,Manufacturing,68142.63,63394.64,63394.64,90,Critical Risk,2026-12-31,Meeting,Payment Plan,20474.61,2027-01-11,2027-01-14,Analyst C,P2 - High Priority
+182,Company 0182,Mid-Market,Manufacturing,69030.94,63122.66,2220.26,70,High Risk,2026-12-31,Email,Escalated,,,2027-01-06,Analyst D,P2 - High Priority
+8,Company 0008,Mid-Market,Retail,118107.55,61460.07,24496.62,55,High Risk,2026-12-31,Meeting,Payment Plan,18337.90,2027-01-27,2027-01-13,Analyst D,P2 - High Priority
+229,Company 0229,Mid-Market,Professional Services,63350.60,61139.95,56955.68,85,Critical Risk,2026-12-31,Email,Promise to Pay,51393.06,2027-01-12,2027-01-12,Analyst D,P2 - High Priority
+19,Company 0019,Mid-Market,Technology,64221.64,60227.54,60227.54,100,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst D,P2 - High Priority
+45,Company 0045,Mid-Market,Education,57865.72,57865.72,57865.72,90,Critical Risk,2026-12-31,Email,Payment Plan,41464.76,2027-01-22,2027-01-06,Analyst D,P2 - High Priority
+7,Company 0007,Mid-Market,Finance,59102.15,51093.16,5236.56,55,High Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-07,Analyst D,P2 - High Priority
+43,Company 0043,Mid-Market,Education,47545.26,47545.26,7043.52,70,High Risk,2026-12-31,Portal,Payment Plan,46131.10,2027-01-15,2027-01-04,Analyst D,P2 - High Priority
+118,Company 0118,Mid-Market,Retail,50320.03,47458.03,46213.36,90,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst C,P2 - High Priority
+178,Company 0178,Enterprise,Technology,201490.78,41624.87,41624.87,15,Low Risk,2026-12-31,Email,Escalated,,,2027-01-13,Analyst D,P2 - High Priority
+64,Company 0064,Mid-Market,Healthcare,46969.59,41073.85,41073.85,80,Critical Risk,2026-12-31,Phone,Promise to Pay,23041.28,2027-01-05,2027-01-03,Analyst D,P2 - High Priority
+275,Company 0275,Mid-Market,Manufacturing,67297.40,38004.74,6439.20,55,High Risk,2026-12-31,Email,No Response,,,2027-01-05,Analyst A,P2 - High Priority
+219,Company 0219,Enterprise,Manufacturing,66084.61,35783.56,35783.56,65,High Risk,2026-12-31,Portal,Pending Suspension,,,2027-01-08,Analyst A,P2 - High Priority
+87,Company 0087,Mid-Market,Finance,33494.47,33494.47,7524.05,55,High Risk,2026-12-31,Email,Escalated,,,2027-01-11,Analyst B,P2 - High Priority
+168,Company 0168,Mid-Market,Retail,33119.40,33119.40,5413.27,50,High Risk,2026-12-31,Email,Dispute,,,2027-01-11,Analyst A,P2 - High Priority
+279,Company 0279,Mid-Market,Retail,36642.52,32710.02,30057.77,90,Critical Risk,2026-12-31,Email,Promise to Pay,32644.70,2027-01-30,2027-01-06,Analyst B,P2 - High Priority
+179,Company 0179,Mid-Market,Healthcare,35230.72,30778.66,30778.66,80,Critical Risk,2026-12-31,Email,Promise to Pay,18682.79,2027-01-25,2027-01-12,Analyst D,P2 - High Priority
+116,Company 0116,Mid-Market,Education,32266.54,28920.93,26094.89,80,Critical Risk,2026-12-31,Email,Escalated,,,2027-01-13,Analyst C,P2 - High Priority
+105,Company 0105,Mid-Market,Technology,28608.81,28608.81,28608.81,80,Critical Risk,2026-12-31,Email,Promise to Pay,11752.39,2027-01-17,2027-01-03,Analyst A,P2 - High Priority
+298,Company 0298,Mid-Market,Technology,27616.15,27616.15,17475.71,85,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst C,P2 - High Priority
+241,Company 0241,Mid-Market,Finance,27278.82,27278.82,2820.17,50,High Risk,2026-12-31,Email,Dispute,,,2027-01-10,Analyst B,P2 - High Priority
+246,Company 0246,Mid-Market,Technology,26697.20,26697.20,6030.84,55,High Risk,2026-12-31,Email,Promise to Pay,18808.82,2027-01-13,2027-01-14,Analyst C,P2 - High Priority
+238,Company 0238,Mid-Market,Healthcare,23333.74,23333.74,20425.75,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst B,P2 - High Priority
+198,Company 0198,Mid-Market,Retail,23169.81,23169.81,4931.99,55,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst B,P2 - High Priority
+117,Company 0117,Mid-Market,Retail,19723.52,19723.52,19723.52,80,Critical Risk,2026-12-31,Email,Promise to Pay,12633.95,2027-01-28,2027-01-09,Analyst C,P2 - High Priority
+189,Company 0189,Mid-Market,Retail,42325.65,19346.46,14730.77,55,High Risk,2026-12-31,Email,Dispute,,,2027-01-13,Analyst C,P2 - High Priority
+299,Company 0299,Mid-Market,Technology,18365.85,18365.85,16243.67,80,Critical Risk,2026-12-31,Email,Payment Plan,7082.76,2027-01-15,2027-01-05,Analyst D,P2 - High Priority
+32,Company 0032,Enterprise,Finance,18022.03,18022.03,18022.03,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst D,P2 - High Priority
+194,Company 0194,Mid-Market,Education,21440.04,17833.24,17833.24,85,Critical Risk,2026-12-31,Meeting,Dispute,,,2027-01-10,Analyst D,P2 - High Priority
+280,Company 0280,Mid-Market,Manufacturing,21099.11,17761.54,14192.02,85,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst D,P2 - High Priority
+55,Company 0055,Mid-Market,Retail,16408.16,16408.16,16408.16,80,Critical Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-13,Analyst C,P2 - High Priority
+277,Company 0277,SMB,Retail,18671.39,15788.94,3121.08,70,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-08,Analyst C,P2 - High Priority
+212,Company 0212,SMB,Professional Services,15366.50,15366.50,3390.67,70,High Risk,2026-12-31,Email,Pending Suspension,,,2027-01-10,Analyst A,P2 - High Priority
+261,Company 0261,SMB,Professional Services,16517.71,14927.36,14544.38,100,Critical Risk,2026-12-31,Email,Promise to Pay,5805.00,2027-01-11,2027-01-14,Analyst D,P2 - High Priority
+29,Company 0029,SMB,Retail,14720.95,14720.95,12368.76,90,Critical Risk,2026-12-31,Email,Promise to Pay,8631.02,2027-01-12,2027-01-06,Analyst C,P2 - High Priority
+256,Company 0256,Mid-Market,Education,14203.01,14203.01,9983.61,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst C,P2 - High Priority
+223,Company 0223,Mid-Market,Technology,14070.18,14070.18,14070.18,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst A,P2 - High Priority
+24,Company 0024,Mid-Market,Finance,13599.29,13599.29,5161.86,65,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst C,P2 - High Priority
+273,Company 0273,SMB,Technology,13369.04,13369.04,5754.63,85,Critical Risk,2026-12-31,Phone,Payment Plan,10566.85,2027-01-30,2027-01-12,Analyst B,P2 - High Priority
+216,Company 0216,Mid-Market,Education,18018.37,13040.45,13040.45,65,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst D,P2 - High Priority
+181,Company 0181,Mid-Market,Professional Services,16176.61,12704.67,12704.67,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-10,Analyst D,P2 - High Priority
+133,Company 0133,SMB,Professional Services,12285.58,12285.58,12063.43,100,Critical Risk,2026-12-31,Phone,Payment Plan,4683.70,2027-01-04,2027-01-05,Analyst C,P2 - High Priority
+270,Company 0270,SMB,Technology,12260.45,12260.45,12260.45,85,Critical Risk,2026-12-31,Phone,Payment Plan,6102.77,2027-01-24,2027-01-10,Analyst A,P2 - High Priority
+193,Company 0193,SMB,Education,12082.13,12082.13,11190.80,90,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst B,P2 - High Priority
+128,Company 0128,SMB,Technology,12767.35,12033.18,6349.65,85,Critical Risk,2026-12-31,Email,Payment Plan,3133.04,2027-01-29,2027-01-08,Analyst D,P2 - High Priority
+208,Company 0208,Mid-Market,Technology,11997.01,11997.01,11997.01,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-09,Analyst A,P2 - High Priority
+61,Company 0061,Mid-Market,Healthcare,13578.86,11211.90,3266.22,50,High Risk,2026-12-31,Email,Promise to Pay,8073.37,2027-01-15,2027-01-14,Analyst D,P2 - High Priority
+232,Company 0232,SMB,Healthcare,21329.07,10701.62,8507.86,70,High Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-05,Analyst A,P2 - High Priority
+129,Company 0129,SMB,Retail,10696.40,10696.40,1346.83,70,High Risk,2026-12-31,Email,Promise to Pay,6047.08,2027-01-20,2027-01-13,Analyst A,P2 - High Priority
+188,Company 0188,SMB,Manufacturing,18383.54,10557.56,10225.96,85,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst D,P2 - High Priority
+71,Company 0071,SMB,Professional Services,10875.13,10252.38,617.20,55,High Risk,2026-12-31,Email,Promise to Pay,9222.60,2027-01-26,2027-01-04,Analyst C,P2 - High Priority
+46,Company 0046,Mid-Market,Finance,9716.22,9716.22,6354.68,80,Critical Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-06,Analyst D,P2 - High Priority
+176,Company 0176,SMB,Professional Services,9524.40,9524.40,8655.72,80,Critical Risk,2026-12-31,Phone,Promise to Pay,5145.30,2027-01-18,2027-01-14,Analyst D,P2 - High Priority
+14,Company 0014,Mid-Market,Finance,9522.60,9522.60,9522.60,80,Critical Risk,2026-12-31,Email,Escalated,,,2027-01-13,Analyst A,P2 - High Priority
+220,Company 0220,SMB,Professional Services,9134.51,9134.51,3325.12,70,High Risk,2026-12-31,Phone,Promise to Pay,8587.18,2027-01-18,2027-01-07,Analyst C,P2 - High Priority
+211,Company 0211,Mid-Market,Technology,13547.84,9031.45,6092.98,50,High Risk,2026-12-31,Email,Escalated,,,2027-01-05,Analyst D,P2 - High Priority
+258,Company 0258,SMB,Technology,8979.75,8979.75,293.86,50,High Risk,2026-12-31,Email,Promise to Pay,6713.89,2027-01-22,2027-01-14,Analyst B,P2 - High Priority
+124,Company 0124,SMB,Technology,8834.94,8834.94,8834.94,80,Critical Risk,2026-12-31,Phone,Dispute,,,2027-01-13,Analyst B,P2 - High Priority
+257,Company 0257,Mid-Market,Healthcare,14727.78,8740.73,8740.73,65,High Risk,2026-12-31,Email,Payment Plan,8193.87,2027-01-14,2027-01-03,Analyst D,P2 - High Priority
+31,Company 0031,Mid-Market,Education,8686.30,8686.30,3876.33,65,High Risk,2026-12-31,Email,No Response,,,2027-01-09,Analyst A,P2 - High Priority
+83,Company 0083,Mid-Market,Professional Services,10228.61,8529.52,6771.35,80,Critical Risk,2026-12-31,Email,Promise to Pay,2303.88,2027-01-03,2027-01-12,Analyst B,P2 - High Priority
+249,Company 0249,SMB,Education,8387.85,8387.85,8387.85,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-11,Analyst D,P2 - High Priority
+243,Company 0243,SMB,Professional Services,8074.48,8074.48,8074.48,85,Critical Risk,2026-12-31,Email,Promise to Pay,8032.52,2027-01-14,2027-01-07,Analyst D,P2 - High Priority
+195,Company 0195,SMB,Retail,8358.15,8039.79,6697.05,85,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst C,P2 - High Priority
+294,Company 0294,SMB,Professional Services,9178.28,7933.61,801.91,55,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst D,P2 - High Priority
+103,Company 0103,SMB,Healthcare,8627.21,7888.19,532.82,70,High Risk,2026-12-31,Email,Promise to Pay,5622.54,2027-01-07,2027-01-08,Analyst D,P2 - High Priority
+262,Company 0262,Mid-Market,Professional Services,11685.82,7811.06,7811.06,65,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst D,P2 - High Priority
+252,Company 0252,Mid-Market,Education,12178.62,7784.82,5959.57,50,High Risk,2026-12-31,Email,Promise to Pay,3922.87,2027-01-10,2027-01-12,Analyst A,P2 - High Priority
+115,Company 0115,SMB,Professional Services,8332.57,7629.75,3813.06,85,Critical Risk,2026-12-31,Email,Promise to Pay,4997.23,2027-01-16,2027-01-11,Analyst D,P2 - High Priority
+15,Company 0015,SMB,Manufacturing,7540.10,7540.10,7540.10,85,Critical Risk,2026-12-31,Email,Escalated,,,2027-01-11,Analyst D,P2 - High Priority
+68,Company 0068,SMB,Professional Services,8387.68,7525.74,7525.74,80,Critical Risk,2026-12-31,Email,Promise to Pay,3480.60,2027-01-25,2027-01-05,Analyst C,P2 - High Priority
+210,Company 0210,SMB,Professional Services,7225.46,7225.46,7225.46,80,Critical Risk,2026-12-31,Portal,Promise to Pay,3403.06,2027-01-04,2027-01-06,Analyst A,P2 - High Priority
+214,Company 0214,Mid-Market,Healthcare,11406.83,6960.06,6960.06,65,High Risk,2026-12-31,Email,Payment Plan,3272.78,2027-01-16,2027-01-10,Analyst A,P2 - High Priority
+4,Company 0004,Mid-Market,Technology,6927.52,6927.52,6927.52,80,Critical Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-03,Analyst B,P2 - High Priority
+285,Company 0285,SMB,Education,6912.99,6912.99,1628.42,50,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst B,P2 - High Priority
+82,Company 0082,SMB,Technology,7233.68,6898.77,3034.61,65,High Risk,2026-12-31,Email,Pending Suspension,,,2027-01-07,Analyst C,P2 - High Priority
+251,Company 0251,Mid-Market,Professional Services,6858.68,6858.68,6858.68,80,Critical Risk,2026-12-31,Email,Promise to Pay,2646.11,2027-01-16,2027-01-12,Analyst A,P2 - High Priority
+157,Company 0157,SMB,Education,6753.09,6753.09,6753.09,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst B,P2 - High Priority
+205,Company 0205,SMB,Education,7418.39,6541.15,3456.28,75,Critical Risk,2026-12-31,Phone,Payment Plan,2719.04,2027-01-13,2027-01-11,Analyst D,P2 - High Priority
+76,Company 0076,SMB,Education,6308.32,6308.32,2988.06,65,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst B,P2 - High Priority
+54,Company 0054,Mid-Market,Education,5843.73,5843.73,3284.67,80,Critical Risk,2026-12-31,Email,Promise to Pay,4304.08,2027-01-05,2027-01-11,Analyst B,P2 - High Priority
+204,Company 0204,SMB,Professional Services,5580.44,5580.44,4827.26,80,Critical Risk,2026-12-31,Meeting,Reminder Sent,,,2027-01-08,Analyst C,P2 - High Priority
+190,Company 0190,SMB,Technology,5154.84,5154.84,4704.86,85,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst B,P2 - High Priority
+160,Company 0160,Mid-Market,Education,4981.94,4981.94,4981.94,80,Critical Risk,2026-12-31,Phone,Promise to Pay,2487.97,2027-01-29,2027-01-04,Analyst C,P2 - High Priority
+94,Company 0094,SMB,Professional Services,6585.51,4956.07,4043.57,80,Critical Risk,2026-12-31,Email,Promise to Pay,2119.40,2027-01-24,2027-01-04,Analyst A,P2 - High Priority
+276,Company 0276,SMB,Retail,5203.94,4889.09,4889.09,80,Critical Risk,2026-12-31,Email,Promise to Pay,1508.59,2027-01-27,2027-01-05,Analyst A,P2 - High Priority
+49,Company 0049,Mid-Market,Professional Services,4858.71,4858.71,4858.71,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-08,Analyst B,P2 - High Priority
+185,Company 0185,Mid-Market,Retail,4850.67,4850.67,4850.67,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst D,P2 - High Priority
+242,Company 0242,Mid-Market,Manufacturing,6172.60,4786.96,1378.48,50,High Risk,2026-12-31,Email,No Response,,,2027-01-04,Analyst B,P2 - High Priority
+57,Company 0057,SMB,Education,5198.12,4782.85,3644.93,85,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst B,P2 - High Priority
+18,Company 0018,SMB,Healthcare,4683.75,4683.75,4683.75,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-11,Analyst B,P2 - High Priority
+221,Company 0221,SMB,Technology,4662.96,4662.96,4399.48,80,Critical Risk,2026-12-31,Email,Promise to Pay,2597.68,2027-01-19,2027-01-14,Analyst B,P2 - High Priority
+50,Company 0050,SMB,Education,8987.84,4466.29,4466.29,55,High Risk,2026-12-31,Email,No Response,,,2027-01-06,Analyst B,P2 - High Priority
+177,Company 0177,SMB,Finance,4242.07,4242.07,4242.07,80,Critical Risk,2026-12-31,Meeting,Payment Plan,3054.35,2027-01-21,2027-01-14,Analyst C,P2 - High Priority
+40,Company 0040,Mid-Market,Professional Services,5556.37,4132.36,4132.36,65,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst A,P2 - High Priority
+152,Company 0152,Mid-Market,Healthcare,6051.59,4092.71,4092.71,65,High Risk,2026-12-31,Email,No Response,,,2027-01-09,Analyst D,P2 - High Priority
+148,Company 0148,SMB,Finance,3989.56,3989.56,3989.56,80,Critical Risk,2026-12-31,Email,Payment Plan,2239.20,2027-01-20,2027-01-14,Analyst C,P2 - High Priority
+260,Company 0260,SMB,Education,4178.07,3970.36,3393.54,80,Critical Risk,2026-12-31,Meeting,Reminder Sent,,,2027-01-09,Analyst B,P2 - High Priority
+96,Company 0096,Mid-Market,Healthcare,5458.37,3890.72,3890.72,65,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst C,P2 - High Priority
+153,Company 0153,SMB,Technology,3863.97,3863.97,3188.89,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst D,P2 - High Priority
+37,Company 0037,SMB,Healthcare,4517.46,3823.26,1031.76,50,High Risk,2026-12-31,Phone,Promise to Pay,3487.13,2027-01-12,2027-01-06,Analyst C,P2 - High Priority
+92,Company 0092,Mid-Market,Education,7067.93,3730.36,3730.36,65,High Risk,2026-12-31,Email,Promise to Pay,3360.50,2027-01-23,2027-01-04,Analyst D,P2 - High Priority
+228,Company 0228,SMB,Professional Services,5063.34,3725.75,3369.05,70,High Risk,2026-12-31,Phone,No Response,,,2027-01-13,Analyst B,P2 - High Priority
+75,Company 0075,SMB,Manufacturing,3424.41,3424.41,1301.33,65,High Risk,2026-12-31,Email,Promise to Pay,1006.05,2027-01-15,2027-01-10,Analyst A,P2 - High Priority
+36,Company 0036,SMB,Manufacturing,4023.22,3423.17,2913.16,80,Critical Risk,2026-12-31,Meeting,Reminder Sent,,,2027-01-11,Analyst D,P2 - High Priority
+284,Company 0284,SMB,Healthcare,3412.23,3412.23,3412.23,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-13,Analyst C,P2 - High Priority
+197,Company 0197,SMB,Professional Services,3590.66,3399.97,3226.54,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst B,P2 - High Priority
+63,Company 0063,SMB,Technology,3907.76,3394.34,2754.56,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst C,P2 - High Priority
+247,Company 0247,Mid-Market,Healthcare,3357.42,3357.42,3357.42,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst A,P2 - High Priority
+93,Company 0093,SMB,Professional Services,3260.27,3260.27,1844.97,80,Critical Risk,2026-12-31,Email,Escalated,,,2027-01-03,Analyst D,P2 - High Priority
+97,Company 0097,SMB,Education,3814.30,3096.86,3096.86,80,Critical Risk,2026-12-31,Phone,Payment Plan,1166.50,2027-01-04,2027-01-06,Analyst A,P2 - High Priority
+39,Company 0039,SMB,Education,2906.53,2906.53,2365.17,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst A,P2 - High Priority
+126,Company 0126,SMB,Technology,2876.13,2876.13,1337.03,65,High Risk,2026-12-31,Email,No Response,,,2027-01-09,Analyst A,P2 - High Priority
+70,Company 0070,SMB,Technology,2838.95,2838.95,365.10,50,High Risk,2026-12-31,Email,Payment Plan,1599.82,2027-01-27,2027-01-12,Analyst B,P2 - High Priority
+282,Company 0282,SMB,Education,3459.29,2794.02,2373.46,80,Critical Risk,2026-12-31,Email,Promise to Pay,1211.68,2027-01-26,2027-01-13,Analyst A,P2 - High Priority
+107,Company 0107,SMB,Technology,3671.65,2768.95,1777.02,70,High Risk,2026-12-31,Email,Promise to Pay,2563.66,2027-01-21,2027-01-11,Analyst B,P2 - High Priority
+222,Company 0222,SMB,Manufacturing,3433.93,2655.66,1739.76,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-13,Analyst A,P2 - High Priority
+10,Company 0010,SMB,Professional Services,3602.23,2607.09,990.86,50,High Risk,2026-12-31,Email,No Response,,,2027-01-13,Analyst C,P2 - High Priority
+244,Company 0244,SMB,Technology,2536.54,2536.54,2122.15,80,Critical Risk,2026-12-31,Meeting,Reminder Sent,,,2027-01-04,Analyst B,P2 - High Priority
+169,Company 0169,SMB,Technology,3420.69,2500.35,2500.35,65,High Risk,2026-12-31,Email,No Response,,,2027-01-05,Analyst B,P2 - High Priority
+146,Company 0146,SMB,Finance,2419.94,2419.94,2419.94,80,Critical Risk,2026-12-31,Portal,Reminder Sent,,,2027-01-13,Analyst A,P2 - High Priority
+11,Company 0011,SMB,Education,2332.72,2332.72,1642.75,80,Critical Risk,2026-12-31,Email,Escalated,,,2027-01-04,Analyst B,P2 - High Priority
+272,Company 0272,SMB,Healthcare,2278.13,2278.13,867.99,65,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst C,P2 - High Priority
+98,Company 0098,SMB,Manufacturing,2197.62,2197.62,2197.62,80,Critical Risk,2026-12-31,Phone,Dispute,,,2027-01-03,Analyst B,P2 - High Priority
+175,Company 0175,SMB,Education,3774.82,2131.61,2131.61,65,High Risk,2026-12-31,Email,Dispute,,,2027-01-03,Analyst B,P2 - High Priority
+5,Company 0005,SMB,Education,2906.97,2106.22,1598.82,65,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-12,Analyst B,P2 - High Priority
+163,Company 0163,SMB,Professional Services,2101.16,2101.16,2101.16,80,Critical Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-13,Analyst B,P2 - High Priority
+51,Company 0051,SMB,Retail,2065.47,2065.47,745.54,65,High Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-07,Analyst C,P2 - High Priority
+48,Company 0048,SMB,Retail,3195.45,2061.21,1821.12,65,High Risk,2026-12-31,Email,Dispute,,,2027-01-12,Analyst C,P2 - High Priority
+240,Company 0240,SMB,Professional Services,2250.18,1991.58,1991.58,80,Critical Risk,2026-12-31,Email,Promise to Pay,1480.85,2027-01-29,2027-01-06,Analyst A,P2 - High Priority
+112,Company 0112,SMB,Retail,1979.85,1979.85,801.85,65,High Risk,2026-12-31,Phone,Promise to Pay,1920.39,2027-01-12,2027-01-13,Analyst C,P2 - High Priority
+230,Company 0230,SMB,Technology,2329.86,1906.28,1906.28,80,Critical Risk,2026-12-31,Phone,Dispute,,,2027-01-05,Analyst C,P2 - High Priority
+34,Company 0034,SMB,Finance,1886.09,1886.09,1886.09,80,Critical Risk,2026-12-31,Phone,Promise to Pay,1402.50,2027-01-07,2027-01-10,Analyst A,P2 - High Priority
+121,Company 0121,SMB,Technology,2177.83,1853.84,1449.34,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-14,Analyst C,P2 - High Priority
+119,Company 0119,SMB,Healthcare,1790.98,1790.98,1317.48,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-07,Analyst A,P2 - High Priority
+155,Company 0155,SMB,Retail,1769.34,1769.34,1258.65,80,Critical Risk,2026-12-31,Email,Promise to Pay,476.06,2027-01-17,2027-01-11,Analyst B,P2 - High Priority
+41,Company 0041,SMB,Manufacturing,1718.65,1718.65,1718.65,80,Critical Risk,2026-12-31,Portal,Promise to Pay,1546.89,2027-01-29,2027-01-12,Analyst C,P2 - High Priority
+53,Company 0053,Mid-Market,Healthcare,1696.68,1696.68,1696.68,80,Critical Risk,2026-12-31,Phone,Payment Plan,1282.79,2027-01-24,2027-01-05,Analyst D,P2 - High Priority
+269,Company 0269,SMB,Retail,1687.61,1687.61,1370.62,80,Critical Risk,2026-12-31,Email,Promise to Pay,1513.84,2027-01-26,2027-01-06,Analyst A,P2 - High Priority
+2,Company 0002,SMB,Education,1670.39,1670.39,1670.39,80,Critical Risk,2026-12-31,Email,Payment Plan,1616.88,2027-01-19,2027-01-07,Analyst D,P2 - High Priority
+239,Company 0239,SMB,Technology,1640.99,1640.99,944.57,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-06,Analyst C,P2 - High Priority
+78,Company 0078,Mid-Market,Technology,2806.13,1618.59,1618.59,65,High Risk,2026-12-31,Phone,Dispute,,,2027-01-08,Analyst C,P2 - High Priority
+66,Company 0066,SMB,Manufacturing,2443.81,1611.19,712.96,50,High Risk,2026-12-31,Meeting,No Response,,,2027-01-11,Analyst A,P2 - High Priority
+111,Company 0111,SMB,Manufacturing,1596.75,1596.75,1596.75,80,Critical Risk,2026-12-31,Email,Promise to Pay,421.59,2027-01-25,2027-01-14,Analyst A,P2 - High Priority
+183,Company 0183,SMB,Technology,1444.17,1444.17,1444.17,80,Critical Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-04,Analyst C,P2 - High Priority
+248,Company 0248,SMB,Technology,1799.69,1438.28,1438.28,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-13,Analyst B,P2 - High Priority
+292,Company 0292,SMB,Manufacturing,1867.82,1380.92,1380.92,65,High Risk,2026-12-31,Phone,No Response,,,2027-01-04,Analyst B,P2 - High Priority
+141,Company 0141,SMB,Education,1366.29,1366.29,995.10,80,Critical Risk,2026-12-31,Email,Escalated,,,2027-01-07,Analyst B,P2 - High Priority
+145,Company 0145,SMB,Education,1572.65,1362.49,513.99,65,High Risk,2026-12-31,Phone,Dispute,,,2027-01-12,Analyst A,P2 - High Priority
+114,Company 0114,SMB,Education,1362.35,1362.35,785.88,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst B,P2 - High Priority
+234,Company 0234,SMB,Healthcare,1585.09,1309.83,1309.83,80,Critical Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-11,Analyst B,P2 - High Priority
+35,Company 0035,SMB,Healthcare,2224.35,1305.21,918.60,50,High Risk,2026-12-31,Phone,No Response,,,2027-01-06,Analyst B,P2 - High Priority
+271,Company 0271,SMB,Retail,1621.94,1298.83,697.94,65,High Risk,2026-12-31,Email,Dispute,,,2027-01-03,Analyst C,P2 - High Priority
+130,Company 0130,SMB,Manufacturing,1284.18,1284.18,569.69,65,High Risk,2026-12-31,Phone,No Response,,,2027-01-13,Analyst D,P2 - High Priority
+16,Company 0016,SMB,Manufacturing,1282.16,1282.16,1282.16,80,Critical Risk,2026-12-31,Email,Promise to Pay,1029.06,2027-01-13,2027-01-12,Analyst C,P2 - High Priority
+218,Company 0218,SMB,Technology,1260.24,1260.24,732.40,80,Critical Risk,2026-12-31,Email,Promise to Pay,322.58,2027-01-29,2027-01-06,Analyst B,P2 - High Priority
+200,Company 0200,SMB,Retail,1247.34,1247.34,1247.34,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst A,P2 - High Priority
+44,Company 0044,SMB,Retail,1608.96,1236.54,1236.54,80,Critical Risk,2026-12-31,Email,Promise to Pay,879.75,2027-01-03,2027-01-04,Analyst D,P2 - High Priority
+147,Company 0147,SMB,Retail,1227.27,1227.27,1227.27,80,Critical Risk,2026-12-31,Email,Promise to Pay,886.08,2027-01-25,2027-01-04,Analyst C,P2 - High Priority
+140,Company 0140,SMB,Professional Services,1220.53,1220.53,1220.53,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-14,Analyst B,P2 - High Priority
+67,Company 0067,SMB,Retail,1216.21,1216.21,398.49,65,High Risk,2026-12-31,Email,No Response,,,2027-01-07,Analyst A,P2 - High Priority
+154,Company 0154,SMB,Professional Services,2195.97,1214.17,578.32,50,High Risk,2026-12-31,Email,No Response,,,2027-01-12,Analyst A,P2 - High Priority
+149,Company 0149,SMB,Finance,1203.98,1203.98,30.36,50,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-10,Analyst C,P2 - High Priority
+28,Company 0028,SMB,Finance,1200.57,1200.57,1200.57,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-09,Analyst C,P2 - High Priority
+192,Company 0192,SMB,Retail,1483.75,1180.78,1180.78,80,Critical Risk,2026-12-31,Email,Promise to Pay,1020.23,2027-01-21,2027-01-03,Analyst C,P2 - High Priority
+255,Company 0255,SMB,Finance,1169.49,1169.49,1029.82,80,Critical Risk,2026-12-31,Email,Escalated,,,2027-01-12,Analyst A,P2 - High Priority
+131,Company 0131,SMB,Education,1160.70,1160.70,1160.70,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst C,P2 - High Priority
+288,Company 0288,SMB,Healthcare,1144.77,1144.77,661.55,80,Critical Risk,2026-12-31,Email,Promise to Pay,708.12,2027-01-23,2027-01-07,Analyst D,P2 - High Priority
+58,Company 0058,SMB,Manufacturing,1108.75,1108.75,392.68,65,High Risk,2026-12-31,Email,No Response,,,2027-01-12,Analyst C,P2 - High Priority
+125,Company 0125,SMB,Education,1632.97,1088.85,637.95,50,High Risk,2026-12-31,Portal,Dispute,,,2027-01-06,Analyst B,P2 - High Priority
+187,Company 0187,SMB,Technology,1760.01,1066.42,1066.42,65,High Risk,2026-12-31,Meeting,Promise to Pay,289.83,2027-01-05,2027-01-13,Analyst C,P2 - High Priority
+79,Company 0079,SMB,Retail,1973.96,1056.20,788.82,50,High Risk,2026-12-31,Email,Promise to Pay,395.50,2027-01-08,2027-01-05,Analyst C,P2 - High Priority
+89,Company 0089,SMB,Retail,1943.45,1056.11,743.74,50,High Risk,2026-12-31,Email,Reminder Sent,,,2027-01-14,Analyst A,P2 - High Priority
+109,Company 0109,SMB,Retail,1349.96,1053.60,875.99,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-14,Analyst D,P2 - High Priority
+166,Company 0166,SMB,Education,1030.78,1030.78,1030.78,80,Critical Risk,2026-12-31,Portal,Reminder Sent,,,2027-01-06,Analyst C,P2 - High Priority
+206,Company 0206,SMB,Education,981.13,981.13,981.13,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst D,P2 - High Priority
+95,Company 0095,SMB,Technology,914.16,914.16,356.35,65,High Risk,2026-12-31,Email,Promise to Pay,438.37,2027-01-29,2027-01-14,Analyst C,P2 - High Priority
+274,Company 0274,SMB,Technology,1160.48,892.65,892.65,80,Critical Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-10,Analyst A,P2 - High Priority
+283,Company 0283,SMB,Retail,836.22,836.22,836.22,80,Critical Risk,2026-12-31,Phone,Dispute,,,2027-01-03,Analyst D,P2 - High Priority
+123,Company 0123,SMB,Education,831.43,831.43,546.47,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst C,P2 - High Priority
+136,Company 0136,SMB,Manufacturing,1433.94,776.23,776.23,65,High Risk,2026-12-31,Email,No Response,,,2027-01-06,Analyst D,P2 - High Priority
+27,Company 0027,SMB,Finance,754.09,754.09,754.09,80,Critical Risk,2026-12-31,Email,Escalated,,,2027-01-09,Analyst C,P2 - High Priority
+86,Company 0086,SMB,Education,652.55,652.55,652.55,80,Critical Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-07,Analyst B,P2 - High Priority
+281,Company 0281,SMB,Technology,541.20,541.20,541.20,80,Critical Risk,2026-12-31,Email,Payment Plan,306.22,2027-01-28,2027-01-11,Analyst A,P2 - High Priority
+52,Company 0052,SMB,Manufacturing,518.38,518.38,518.38,80,Critical Risk,2026-12-31,Email,Escalated,,,2027-01-13,Analyst B,P2 - High Priority
+184,Company 0184,SMB,Technology,512.81,512.81,388.59,80,Critical Risk,2026-12-31,Email,Promise to Pay,401.55,2027-01-17,2027-01-04,Analyst A,P2 - High Priority
+250,Company 0250,SMB,Manufacturing,476.69,476.69,147.39,65,High Risk,2026-12-31,Email,Promise to Pay,196.82,2027-01-28,2027-01-12,Analyst A,P2 - High Priority
+263,Company 0263,SMB,Technology,458.71,458.71,458.71,80,Critical Risk,2026-12-31,Email,Escalated,,,2027-01-03,Analyst A,P2 - High Priority
+72,Company 0072,SMB,Manufacturing,251.55,251.55,74.17,65,High Risk,2026-12-31,Phone,Promise to Pay,237.04,2027-01-18,2027-01-07,Analyst B,P2 - High Priority
+253,Company 0253,SMB,Professional Services,194.45,194.45,194.45,80,Critical Risk,2026-12-31,Email,Payment Plan,102.66,2027-01-16,2027-01-11,Analyst D,P2 - High Priority
+150,Company 0150,SMB,Healthcare,169.36,169.36,169.36,80,Critical Risk,2026-12-31,Email,Reminder Sent,,,2027-01-03,Analyst C,P2 - High Priority
+138,Company 0138,SMB,Finance,91.38,91.38,91.38,80,Critical Risk,2026-12-31,Phone,Promise to Pay,41.58,2027-01-19,2027-01-04,Analyst D,P2 - High Priority
+77,Company 0077,SMB,Manufacturing,41.23,41.23,41.23,80,Critical Risk,2026-12-31,Email,Dispute,,,2027-01-04,Analyst B,P2 - High Priority
+101,Company 0101,Enterprise,Retail,135833.81,54393.21,47084.41,45,Medium Risk,2026-12-31,Portal,Payment Plan,47485.17,2027-01-04,2027-01-14,Analyst A,P3 - Follow-up Required
+132,Company 0132,Enterprise,Finance,57924.49,26430.96,26430.96,35,Medium Risk,2026-12-31,Email,Promise to Pay,22489.32,2027-01-07,2027-01-14,Analyst B,P3 - Follow-up Required
+23,Company 0023,Enterprise,Healthcare,19523.20,9231.71,0.00,10,Low Risk,2026-12-31,Portal,Payment Plan,8353.06,2027-01-13,2027-01-13,Analyst C,P3 - Follow-up Required
+20,Company 0020,Mid-Market,Technology,54366.44,9029.15,9029.15,20,Low Risk,2026-12-31,Email,Dispute,,,2027-01-14,Analyst C,P3 - Follow-up Required
+286,Company 0286,SMB,Education,8793.00,8793.00,0.00,40,Medium Risk,2026-12-31,Meeting,Promise to Pay,3899.55,2027-01-06,2027-01-08,Analyst C,P3 - Follow-up Required
+295,Company 0295,Mid-Market,Education,6317.95,6317.95,0.00,40,Medium Risk,2026-12-31,Email,Promise to Pay,2618.33,2027-01-21,2027-01-13,Analyst D,P3 - Follow-up Required
+81,Company 0081,Mid-Market,Education,68013.07,5959.40,1270.09,15,Low Risk,2026-12-31,Email,Dispute,,,2027-01-03,Analyst D,P3 - Follow-up Required
+134,Company 0134,SMB,Education,15313.77,2968.78,2968.78,30,Medium Risk,2026-12-31,Phone,Payment Plan,1098.59,2027-01-16,2027-01-11,Analyst A,P3 - Follow-up Required
+196,Company 0196,SMB,Finance,2830.32,2830.32,0.00,40,Medium Risk,2026-12-31,Email,Payment Plan,1320.41,2027-01-22,2027-01-09,Analyst A,P3 - Follow-up Required
+91,Company 0091,SMB,Professional Services,7085.87,2329.30,669.86,25,Medium Risk,2026-12-31,Email,Promise to Pay,1012.12,2027-01-15,2027-01-03,Analyst C,P3 - Follow-up Required
+25,Company 0025,Mid-Market,Manufacturing,30164.11,1130.96,1130.96,10,Low Risk,2026-12-31,Phone,Dispute,,,2027-01-03,Analyst A,P3 - Follow-up Required
+209,Company 0209,SMB,Finance,3168.81,755.63,755.63,10,Low Risk,2026-12-31,Email,Promise to Pay,492.84,2027-01-25,2027-01-11,Analyst D,P3 - Follow-up Required
+278,Company 0278,SMB,Education,1631.80,719.35,719.35,35,Medium Risk,2026-12-31,Meeting,Promise to Pay,184.98,2027-01-09,2027-01-05,Analyst C,P3 - Follow-up Required
+142,Company 0142,SMB,Education,1695.63,683.98,575.02,35,Medium Risk,2026-12-31,Phone,Dispute,,,2027-01-06,Analyst B,P3 - Follow-up Required
+113,Company 0113,SMB,Education,920.27,469.75,162.95,35,Medium Risk,2026-12-31,Email,Promise to Pay,332.23,2027-01-23,2027-01-06,Analyst B,P3 - Follow-up Required
+199,Company 0199,SMB,Finance,1115.34,367.48,367.48,35,Medium Risk,2026-12-31,Meeting,Dispute,,,2027-01-12,Analyst D,P3 - Follow-up Required
+144,Company 0144,SMB,Healthcare,1536.41,349.94,285.03,10,Low Risk,2026-12-31,Phone,Dispute,,,2027-01-09,Analyst C,P3 - Follow-up Required
+268,Company 0268,SMB,Education,3128.02,147.41,147.41,15,Low Risk,2026-12-31,Email,Payment Plan,96.55,2027-01-14,2027-01-05,Analyst C,P3 - Follow-up Required
+174,Company 0174,Enterprise,Education,140875.01,63166.16,63166.16,35,Medium Risk,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst D,P4 - Standard Monitoring
+297,Company 0297,Enterprise,Retail,105388.58,41053.40,41053.40,35,Medium Risk,2026-12-31,Phone,No Response,,,2027-01-13,Analyst B,P4 - Standard Monitoring
+65,Company 0065,Mid-Market,Manufacturing,26996.97,26996.97,0.00,40,Medium Risk,2026-12-31,Phone,No Response,,,2027-01-05,Analyst B,P4 - Standard Monitoring
+162,Company 0162,Enterprise,Retail,49875.93,21297.62,0.00,10,Low Risk,2026-12-31,Email,Reminder Sent,,,2027-01-08,Analyst C,P4 - Standard Monitoring
+120,Company 0120,Mid-Market,Manufacturing,21402.02,15492.91,5182.68,40,Medium Risk,2026-12-31,Email,No Response,,,2027-01-03,Analyst D,P4 - Standard Monitoring
+245,Company 0245,Mid-Market,Technology,24107.02,14377.06,4701.91,35,Medium Risk,2026-12-31,Email,Pending Suspension,,,2027-01-12,Analyst D,P4 - Standard Monitoring
+80,Company 0080,Mid-Market,Professional Services,53090.80,9745.22,6469.48,15,Low Risk,2026-12-31,Phone,Pending Suspension,,,2027-01-11,Analyst C,P4 - Standard Monitoring
+122,Company 0122,Mid-Market,Professional Services,52796.62,9590.35,6086.65,15,Low Risk,2026-12-31,Phone,No Response,,,2027-01-04,Analyst C,P4 - Standard Monitoring
+296,Company 0296,Enterprise,Manufacturing,73275.08,8985.65,8985.65,10,Low Risk,2026-12-31,Email,Reminder Sent,,,2027-01-05,Analyst A,P4 - Standard Monitoring
+201,Company 0201,Mid-Market,Technology,14473.95,7767.51,2964.02,35,Medium Risk,2026-12-31,Portal,No Response,,,2027-01-07,Analyst D,P4 - Standard Monitoring
+215,Company 0215,Mid-Market,Education,11702.89,7079.28,2785.79,35,Medium Risk,2026-12-31,Email,No Response,,,2027-01-08,Analyst A,P4 - Standard Monitoring
+3,Company 0003,Mid-Market,Education,12054.26,5947.69,5947.69,35,Medium Risk,2026-12-31,Email,Reminder Sent,,,2027-01-11,Analyst C,P4 - Standard Monitoring
+236,Company 0236,Mid-Market,Education,15973.18,4211.83,2971.96,20,Low Risk,2026-12-31,Phone,No Response,,,2027-01-08,Analyst A,P4 - Standard Monitoring
+62,Company 0062,SMB,Education,5151.57,3592.13,429.73,35,Medium Risk,2026-12-31,Meeting,Pending Suspension,,,2027-01-04,Analyst D,P4 - Standard Monitoring
+9,Company 0009,SMB,Professional Services,9951.81,2503.45,2503.45,40,Medium Risk,2026-12-31,Email,No Response,,,2027-01-05,Analyst D,P4 - Standard Monitoring
+237,Company 0237,SMB,Education,5335.66,2370.44,2370.44,35,Medium Risk,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst D,P4 - Standard Monitoring
+259,Company 0259,SMB,Manufacturing,8387.16,2165.16,1786.55,40,Medium Risk,2026-12-31,Email,No Response,,,2027-01-09,Analyst D,P4 - Standard Monitoring
+74,Company 0074,SMB,Technology,4603.29,1822.23,70.77,25,Medium Risk,2026-12-31,Meeting,No Response,,,2027-01-11,Analyst C,P4 - Standard Monitoring
+21,Company 0021,Mid-Market,Retail,5214.79,1737.54,1737.54,35,Medium Risk,2026-12-31,Email,No Response,,,2027-01-06,Analyst A,P4 - Standard Monitoring
+156,Company 0156,Mid-Market,Retail,8660.67,1686.98,1686.98,10,Low Risk,2026-12-31,Email,Pending Suspension,,,2027-01-05,Analyst C,P4 - Standard Monitoring
+106,Company 0106,Mid-Market,Retail,6318.64,1592.49,1592.49,35,Medium Risk,2026-12-31,Email,Reminder Sent,,,2027-01-04,Analyst D,P4 - Standard Monitoring
+73,Company 0073,Mid-Market,Manufacturing,102636.93,1321.19,1321.19,30,Medium Risk,2026-12-31,Meeting,No Response,,,2027-01-12,Analyst A,P4 - Standard Monitoring
+47,Company 0047,SMB,Retail,4534.36,931.55,931.55,10,Low Risk,2026-12-31,Email,No Response,,,2027-01-14,Analyst B,P4 - Standard Monitoring
+171,Company 0171,SMB,Manufacturing,1537.67,679.17,679.17,35,Medium Risk,2026-12-31,Email,No Response,,,2027-01-12,Analyst D,P4 - Standard Monitoring
+267,Company 0267,SMB,Education,3413.13,591.73,591.73,10,Low Risk,2026-12-31,Email,No Response,,,2027-01-04,Analyst D,P4 - Standard Monitoring
+164,Company 0164,SMB,Professional Services,502.25,502.25,0.00,40,Medium Risk,2026-12-31,Phone,No Response,,,2027-01-09,Analyst D,P4 - Standard Monitoring
+203,Company 0203,SMB,Retail,313.12,313.12,0.00,40,Medium Risk,2026-12-31,Phone,Reminder Sent,,,2027-01-12,Analyst C,P4 - Standard Monitoring
+173,Company 0173,SMB,Technology,198.43,198.43,0.00,40,Medium Risk,2026-12-31,Email,Reminder Sent,,,2027-01-06,Analyst B,P4 - Standard Monitoring

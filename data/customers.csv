@@ -1,0 +1,301 @@
+customer_id,customer_name,industry,segment,country,payment_terms,credit_limit,customer_since,customer_status
+1,Company 0001,Manufacturing,Mid-Market,United States,60,75089,2024-05-28,Active
+2,Company 0002,Education,SMB,United Kingdom,15,7587,2023-12-23,Active
+3,Company 0003,Education,Mid-Market,Canada,60,45636,2021-02-08,Active
+4,Company 0004,Technology,Mid-Market,United States,60,35399,2024-03-10,Active
+5,Company 0005,Education,SMB,United States,15,10670,2020-05-05,Active
+6,Company 0006,Retail,Enterprise,United States,45,369895,2021-06-03,Active
+7,Company 0007,Finance,Mid-Market,Australia,60,93275,2023-07-14,Active
+8,Company 0008,Retail,Mid-Market,United States,60,40189,2021-07-09,Inactive
+9,Company 0009,Professional Services,SMB,Canada,30,15842,2023-08-27,Active
+10,Company 0010,Professional Services,SMB,United States,30,19028,2024-05-16,Active
+11,Company 0011,Education,SMB,United States,30,24059,2020-04-30,Active
+12,Company 0012,Retail,Enterprise,United States,60,344024,2020-02-13,Active
+13,Company 0013,Education,Mid-Market,United Kingdom,60,44133,2024-09-13,Active
+14,Company 0014,Finance,Mid-Market,United States,30,71911,2022-08-08,Active
+15,Company 0015,Manufacturing,SMB,United States,15,11410,2022-07-14,Inactive
+16,Company 0016,Manufacturing,SMB,United States,30,24523,2022-04-27,Active
+17,Company 0017,Healthcare,SMB,United States,30,12993,2022-03-03,Active
+18,Company 0018,Healthcare,SMB,United Kingdom,15,18709,2023-06-14,Active
+19,Company 0019,Technology,Mid-Market,United States,45,26742,2022-11-25,Active
+20,Company 0020,Technology,Mid-Market,United States,45,55005,2020-10-25,Active
+21,Company 0021,Retail,Mid-Market,United States,60,90633,2023-02-18,Active
+22,Company 0022,Retail,SMB,United States,30,17205,2023-05-06,Active
+23,Company 0023,Healthcare,Enterprise,United States,60,277577,2020-07-26,Active
+24,Company 0024,Finance,Mid-Market,United States,30,95196,2021-11-19,Active
+25,Company 0025,Manufacturing,Mid-Market,United States,60,89049,2023-12-15,Active
+26,Company 0026,Healthcare,SMB,United States,15,11444,2023-02-04,Inactive
+27,Company 0027,Finance,SMB,United States,30,15891,2020-09-06,Active
+28,Company 0028,Finance,SMB,United States,30,14796,2020-03-14,Active
+29,Company 0029,Retail,SMB,United States,15,17644,2022-11-27,Active
+30,Company 0030,Finance,Mid-Market,United States,60,50058,2022-04-23,Inactive
+31,Company 0031,Education,Mid-Market,United States,60,43315,2024-10-21,Active
+32,Company 0032,Finance,Enterprise,United States,60,465069,2022-08-12,Inactive
+33,Company 0033,Retail,SMB,United States,30,23478,2024-08-28,Active
+34,Company 0034,Finance,SMB,United States,15,21867,2021-01-26,Active
+35,Company 0035,Healthcare,SMB,United States,30,24565,2022-03-28,Suspended
+36,Company 0036,Manufacturing,SMB,United States,15,19900,2020-09-12,Active
+37,Company 0037,Healthcare,SMB,United States,30,20294,2022-11-15,Active
+38,Company 0038,Finance,SMB,United States,15,20252,2020-12-10,Active
+39,Company 0039,Education,SMB,United States,15,14612,2022-06-18,Active
+40,Company 0040,Professional Services,Mid-Market,United States,45,59234,2021-09-20,Active
+41,Company 0041,Manufacturing,SMB,Canada,30,9804,2020-12-05,Active
+42,Company 0042,Professional Services,Mid-Market,United States,45,73362,2020-06-25,Active
+43,Company 0043,Education,Mid-Market,United States,45,46699,2022-07-24,Active
+44,Company 0044,Retail,SMB,United States,15,10156,2024-09-26,Active
+45,Company 0045,Education,Mid-Market,Canada,45,68947,2020-12-29,Active
+46,Company 0046,Finance,Mid-Market,United States,45,55749,2022-01-09,Active
+47,Company 0047,Retail,SMB,United States,15,9377,2021-02-14,Active
+48,Company 0048,Retail,SMB,United States,30,21321,2024-01-17,Active
+49,Company 0049,Professional Services,Mid-Market,United States,30,89543,2022-01-28,Active
+50,Company 0050,Education,SMB,United States,30,8354,2024-11-15,Active
+51,Company 0051,Retail,SMB,Canada,15,5150,2021-03-23,Active
+52,Company 0052,Manufacturing,SMB,United Kingdom,15,11722,2020-05-27,Active
+53,Company 0053,Healthcare,Mid-Market,United Kingdom,45,84814,2022-11-30,Inactive
+54,Company 0054,Education,Mid-Market,United States,30,87938,2023-04-05,Active
+55,Company 0055,Retail,Mid-Market,United States,30,35374,2024-12-15,Active
+56,Company 0056,Retail,Mid-Market,Canada,60,83075,2024-05-11,Active
+57,Company 0057,Education,SMB,United States,30,7314,2024-06-03,Active
+58,Company 0058,Manufacturing,SMB,Canada,15,12801,2023-03-04,Active
+59,Company 0059,Technology,SMB,United States,15,24973,2021-10-19,Active
+60,Company 0060,Finance,SMB,United States,15,8852,2022-02-22,Suspended
+61,Company 0061,Healthcare,Mid-Market,United States,60,36547,2020-09-01,Active
+62,Company 0062,Education,SMB,Canada,15,13456,2022-02-26,Active
+63,Company 0063,Technology,SMB,United States,15,17393,2021-10-27,Suspended
+64,Company 0064,Healthcare,Mid-Market,United States,60,94968,2020-03-06,Active
+65,Company 0065,Manufacturing,Mid-Market,United States,30,98562,2021-01-08,Active
+66,Company 0066,Manufacturing,SMB,United States,30,6392,2022-09-03,Inactive
+67,Company 0067,Retail,SMB,United States,30,7760,2021-11-05,Inactive
+68,Company 0068,Professional Services,SMB,Canada,30,20815,2024-12-20,Active
+69,Company 0069,Professional Services,SMB,United States,15,10412,2022-05-24,Active
+70,Company 0070,Technology,SMB,Canada,15,22697,2024-10-17,Active
+71,Company 0071,Professional Services,SMB,United Kingdom,15,18269,2023-04-22,Active
+72,Company 0072,Manufacturing,SMB,United States,15,7237,2020-03-14,Active
+73,Company 0073,Manufacturing,Mid-Market,United States,60,87440,2021-01-06,Active
+74,Company 0074,Technology,SMB,United States,30,8527,2023-07-13,Active
+75,Company 0075,Manufacturing,SMB,United States,15,13470,2022-09-22,Active
+76,Company 0076,Education,SMB,United States,30,16044,2021-07-05,Active
+77,Company 0077,Manufacturing,SMB,Australia,15,15015,2022-08-11,Active
+78,Company 0078,Technology,Mid-Market,Australia,30,76462,2024-07-07,Active
+79,Company 0079,Retail,SMB,Canada,30,18054,2021-12-11,Inactive
+80,Company 0080,Professional Services,Mid-Market,United States,30,99404,2020-03-23,Active
+81,Company 0081,Education,Mid-Market,United States,30,99957,2021-07-22,Active
+82,Company 0082,Technology,SMB,Canada,15,15329,2024-09-05,Active
+83,Company 0083,Professional Services,Mid-Market,United States,30,32140,2023-10-23,Active
+84,Company 0084,Professional Services,SMB,United States,30,19557,2024-03-10,Active
+85,Company 0085,Healthcare,SMB,United States,15,24534,2024-07-23,Active
+86,Company 0086,Education,SMB,United States,15,11366,2020-08-02,Active
+87,Company 0087,Finance,Mid-Market,United States,30,59591,2021-05-31,Active
+88,Company 0088,Manufacturing,SMB,United States,15,13495,2020-04-19,Suspended
+89,Company 0089,Retail,SMB,United States,15,6028,2020-01-09,Active
+90,Company 0090,Education,SMB,Canada,15,18445,2024-03-05,Active
+91,Company 0091,Professional Services,SMB,Australia,30,12067,2024-09-07,Active
+92,Company 0092,Education,Mid-Market,United States,30,84060,2020-10-11,Active
+93,Company 0093,Professional Services,SMB,Canada,30,21643,2023-08-12,Active
+94,Company 0094,Professional Services,SMB,Australia,30,21425,2022-09-04,Active
+95,Company 0095,Technology,SMB,United States,30,13333,2020-05-06,Active
+96,Company 0096,Healthcare,Mid-Market,United States,45,49116,2024-07-31,Inactive
+97,Company 0097,Education,SMB,United States,15,19977,2024-05-10,Active
+98,Company 0098,Manufacturing,SMB,United States,30,21028,2022-11-02,Active
+99,Company 0099,Technology,SMB,Canada,15,14825,2023-07-17,Active
+100,Company 0100,Technology,Enterprise,United States,45,457213,2021-12-26,Suspended
+101,Company 0101,Retail,Enterprise,United States,45,157563,2023-12-19,Active
+102,Company 0102,Manufacturing,Mid-Market,United States,45,90931,2022-03-24,Active
+103,Company 0103,Healthcare,SMB,United States,30,6922,2024-12-12,Inactive
+104,Company 0104,Healthcare,Enterprise,United Kingdom,45,161410,2020-04-25,Inactive
+105,Company 0105,Technology,Mid-Market,United States,30,65038,2020-11-10,Active
+106,Company 0106,Retail,Mid-Market,United States,30,30063,2024-11-04,Active
+107,Company 0107,Technology,SMB,United States,30,6056,2021-06-11,Active
+108,Company 0108,Manufacturing,SMB,United States,15,5010,2021-07-21,Inactive
+109,Company 0109,Retail,SMB,United States,15,13726,2023-12-16,Active
+110,Company 0110,Retail,Enterprise,United States,90,409850,2020-12-11,Active
+111,Company 0111,Manufacturing,SMB,United States,15,5696,2022-07-27,Active
+112,Company 0112,Retail,SMB,United States,15,18045,2021-06-06,Active
+113,Company 0113,Education,SMB,Canada,30,21463,2020-12-27,Active
+114,Company 0114,Education,SMB,United States,15,8360,2024-10-27,Active
+115,Company 0115,Professional Services,SMB,United States,15,7937,2020-12-31,Active
+116,Company 0116,Education,Mid-Market,United States,30,89560,2020-06-21,Inactive
+117,Company 0117,Retail,Mid-Market,Canada,30,86735,2023-05-16,Inactive
+118,Company 0118,Retail,Mid-Market,United States,45,65421,2024-05-03,Active
+119,Company 0119,Healthcare,SMB,United States,15,21384,2020-08-20,Active
+120,Company 0120,Manufacturing,Mid-Market,United States,30,31956,2023-07-17,Active
+121,Company 0121,Technology,SMB,United States,15,12890,2022-09-15,Active
+122,Company 0122,Professional Services,Mid-Market,Canada,45,80335,2024-02-25,Active
+123,Company 0123,Education,SMB,United States,30,10149,2020-08-19,Suspended
+124,Company 0124,Technology,SMB,Canada,15,20047,2024-11-17,Active
+125,Company 0125,Education,SMB,United Kingdom,15,15084,2023-02-05,Active
+126,Company 0126,Technology,SMB,United States,30,20006,2024-03-18,Inactive
+127,Company 0127,Education,SMB,United Kingdom,30,14294,2021-10-23,Active
+128,Company 0128,Technology,SMB,United States,15,12358,2024-09-19,Active
+129,Company 0129,Retail,SMB,United Kingdom,15,9384,2023-02-18,Active
+130,Company 0130,Manufacturing,SMB,United States,30,9167,2020-08-19,Active
+131,Company 0131,Education,SMB,United States,30,20030,2024-08-13,Active
+132,Company 0132,Finance,Enterprise,United States,90,147564,2023-12-24,Active
+133,Company 0133,Professional Services,SMB,United States,30,6719,2021-07-02,Inactive
+134,Company 0134,Education,SMB,United States,15,8526,2022-09-23,Active
+135,Company 0135,Healthcare,SMB,United Kingdom,15,8507,2021-12-09,Active
+136,Company 0136,Manufacturing,SMB,United States,15,21462,2022-09-19,Active
+137,Company 0137,Education,Enterprise,United States,45,259403,2024-10-29,Active
+138,Company 0138,Finance,SMB,United States,30,24808,2024-06-30,Active
+139,Company 0139,Education,Mid-Market,United States,60,35290,2021-01-28,Active
+140,Company 0140,Professional Services,SMB,United States,30,18071,2024-11-10,Active
+141,Company 0141,Education,SMB,United Kingdom,15,13975,2022-03-11,Active
+142,Company 0142,Education,SMB,United States,30,12858,2023-07-11,Suspended
+143,Company 0143,Manufacturing,Enterprise,United States,45,450034,2023-10-28,Active
+144,Company 0144,Healthcare,SMB,United States,30,24512,2022-06-01,Active
+145,Company 0145,Education,SMB,United States,30,22458,2022-04-14,Active
+146,Company 0146,Finance,SMB,United States,15,8846,2022-04-13,Inactive
+147,Company 0147,Retail,SMB,Canada,30,9416,2024-04-24,Active
+148,Company 0148,Finance,SMB,United States,15,18122,2021-12-06,Active
+149,Company 0149,Finance,SMB,Australia,30,10781,2021-05-26,Active
+150,Company 0150,Healthcare,SMB,United States,15,19695,2021-10-22,Active
+151,Company 0151,Professional Services,Mid-Market,United States,30,67482,2020-12-22,Active
+152,Company 0152,Healthcare,Mid-Market,Canada,60,66318,2021-12-16,Active
+153,Company 0153,Technology,SMB,United Kingdom,15,21571,2020-07-27,Active
+154,Company 0154,Professional Services,SMB,Canada,15,19211,2020-06-12,Active
+155,Company 0155,Retail,SMB,Australia,15,5531,2023-08-15,Suspended
+156,Company 0156,Retail,Mid-Market,Canada,45,28709,2020-05-21,Active
+157,Company 0157,Education,SMB,United Kingdom,30,17031,2022-11-04,Active
+158,Company 0158,Finance,Mid-Market,United States,45,61464,2023-11-25,Active
+159,Company 0159,Technology,Mid-Market,Canada,45,44514,2023-08-16,Active
+160,Company 0160,Education,Mid-Market,United States,30,56399,2022-03-25,Active
+161,Company 0161,Healthcare,SMB,United States,15,20158,2020-12-19,Active
+162,Company 0162,Retail,Enterprise,United States,45,430645,2024-08-27,Inactive
+163,Company 0163,Professional Services,SMB,Australia,15,16225,2024-03-05,Inactive
+164,Company 0164,Professional Services,SMB,Australia,15,12707,2023-01-23,Suspended
+165,Company 0165,Finance,SMB,United States,30,10414,2020-06-07,Suspended
+166,Company 0166,Education,SMB,Canada,15,15438,2020-03-05,Suspended
+167,Company 0167,Manufacturing,Mid-Market,Canada,30,48606,2021-07-29,Active
+168,Company 0168,Retail,Mid-Market,United States,45,67307,2020-10-14,Active
+169,Company 0169,Technology,SMB,United States,30,18533,2024-04-20,Active
+170,Company 0170,Finance,Enterprise,United States,90,126431,2021-01-11,Active
+171,Company 0171,Manufacturing,SMB,Canada,15,5021,2021-05-31,Active
+172,Company 0172,Professional Services,SMB,United States,15,9245,2024-11-17,Active
+173,Company 0173,Technology,SMB,Australia,30,22891,2024-02-03,Active
+174,Company 0174,Education,Enterprise,United States,90,358516,2021-02-03,Active
+175,Company 0175,Education,SMB,Australia,30,8439,2021-12-01,Active
+176,Company 0176,Professional Services,SMB,United States,30,22806,2022-07-31,Active
+177,Company 0177,Finance,SMB,Canada,15,14399,2023-04-28,Active
+178,Company 0178,Technology,Enterprise,United States,90,290437,2024-09-06,Inactive
+179,Company 0179,Healthcare,Mid-Market,United States,60,95166,2024-05-10,Active
+180,Company 0180,Education,Mid-Market,Canada,45,29461,2024-11-20,Active
+181,Company 0181,Professional Services,Mid-Market,United Kingdom,45,41138,2020-03-15,Active
+182,Company 0182,Manufacturing,Mid-Market,Canada,45,68933,2021-03-07,Active
+183,Company 0183,Technology,SMB,United States,15,8909,2022-10-25,Active
+184,Company 0184,Technology,SMB,United States,15,18591,2020-03-30,Active
+185,Company 0185,Retail,Mid-Market,United States,30,41057,2021-10-11,Active
+186,Company 0186,Manufacturing,Mid-Market,United States,60,32436,2020-10-07,Active
+187,Company 0187,Technology,SMB,United States,15,9139,2024-08-31,Inactive
+188,Company 0188,Manufacturing,SMB,Canada,15,13455,2020-04-25,Active
+189,Company 0189,Retail,Mid-Market,Canada,45,38210,2020-09-28,Inactive
+190,Company 0190,Technology,SMB,United Kingdom,15,7693,2020-12-22,Active
+191,Company 0191,Technology,Enterprise,Canada,60,444113,2020-09-28,Active
+192,Company 0192,Retail,SMB,Canada,15,11408,2022-11-04,Active
+193,Company 0193,Education,SMB,United States,15,12215,2021-10-27,Active
+194,Company 0194,Education,Mid-Market,United States,30,29145,2024-07-25,Active
+195,Company 0195,Retail,SMB,United States,30,12147,2021-04-21,Active
+196,Company 0196,Finance,SMB,United Kingdom,15,10296,2022-09-08,Active
+197,Company 0197,Professional Services,SMB,United States,30,17210,2023-04-20,Active
+198,Company 0198,Retail,Mid-Market,United States,45,40404,2023-02-17,Inactive
+199,Company 0199,Finance,SMB,United States,30,22768,2023-12-25,Inactive
+200,Company 0200,Retail,SMB,United States,15,23594,2021-01-03,Active
+201,Company 0201,Technology,Mid-Market,United States,60,32487,2022-07-16,Active
+202,Company 0202,Finance,Enterprise,United Kingdom,90,142961,2024-01-02,Active
+203,Company 0203,Retail,SMB,United States,15,7306,2024-04-25,Active
+204,Company 0204,Professional Services,SMB,United States,15,17392,2023-02-02,Active
+205,Company 0205,Education,SMB,United Kingdom,15,7439,2023-04-06,Inactive
+206,Company 0206,Education,SMB,United States,15,22048,2024-04-27,Inactive
+207,Company 0207,Retail,SMB,United Kingdom,30,20086,2023-02-15,Active
+208,Company 0208,Technology,Mid-Market,United States,30,86486,2024-09-29,Active
+209,Company 0209,Finance,SMB,United States,30,15521,2020-08-21,Active
+210,Company 0210,Professional Services,SMB,United States,15,24934,2021-09-27,Active
+211,Company 0211,Technology,Mid-Market,United States,45,28313,2020-07-23,Active
+212,Company 0212,Professional Services,SMB,United Kingdom,15,13025,2020-06-14,Active
+213,Company 0213,Manufacturing,SMB,United States,15,11479,2022-05-12,Active
+214,Company 0214,Healthcare,Mid-Market,United States,45,96149,2021-02-16,Active
+215,Company 0215,Education,Mid-Market,United States,30,68265,2022-01-13,Suspended
+216,Company 0216,Education,Mid-Market,Canada,60,85465,2022-03-10,Active
+217,Company 0217,Technology,SMB,Canada,30,8406,2023-02-08,Suspended
+218,Company 0218,Technology,SMB,Australia,30,24573,2024-09-23,Active
+219,Company 0219,Manufacturing,Enterprise,United States,45,299456,2024-03-31,Active
+220,Company 0220,Professional Services,SMB,United States,30,14873,2021-11-22,Active
+221,Company 0221,Technology,SMB,United States,15,24418,2021-08-17,Active
+222,Company 0222,Manufacturing,SMB,United States,30,12615,2023-11-09,Active
+223,Company 0223,Technology,Mid-Market,Australia,60,54814,2020-08-13,Active
+224,Company 0224,Manufacturing,Enterprise,Canada,90,333901,2022-09-14,Inactive
+225,Company 0225,Manufacturing,SMB,United States,15,7561,2022-02-11,Active
+226,Company 0226,Technology,Enterprise,United States,60,228434,2020-11-29,Active
+227,Company 0227,Manufacturing,SMB,United Kingdom,15,8864,2023-01-31,Active
+228,Company 0228,Professional Services,SMB,United States,30,7065,2021-08-08,Active
+229,Company 0229,Professional Services,Mid-Market,United States,60,89961,2020-12-05,Active
+230,Company 0230,Technology,SMB,United States,15,16787,2023-04-08,Active
+231,Company 0231,Healthcare,SMB,United States,30,12173,2020-11-14,Suspended
+232,Company 0232,Healthcare,SMB,United States,30,13173,2023-05-14,Active
+233,Company 0233,Retail,Enterprise,United States,60,272608,2020-10-23,Active
+234,Company 0234,Healthcare,SMB,United States,30,17663,2022-03-05,Active
+235,Company 0235,Education,Enterprise,United States,60,470708,2024-01-16,Active
+236,Company 0236,Education,Mid-Market,United States,60,94959,2021-02-21,Inactive
+237,Company 0237,Education,SMB,United States,30,12830,2023-11-03,Active
+238,Company 0238,Healthcare,Mid-Market,Australia,60,49695,2023-08-11,Active
+239,Company 0239,Technology,SMB,Canada,15,14021,2024-07-07,Active
+240,Company 0240,Professional Services,SMB,United States,30,16359,2020-11-04,Active
+241,Company 0241,Finance,Mid-Market,United States,45,59636,2023-07-30,Active
+242,Company 0242,Manufacturing,Mid-Market,United Kingdom,30,74407,2024-09-07,Active
+243,Company 0243,Professional Services,SMB,United States,15,16088,2023-10-26,Active
+244,Company 0244,Technology,SMB,United States,15,11414,2020-12-09,Active
+245,Company 0245,Technology,Mid-Market,United Kingdom,60,50930,2024-02-11,Inactive
+246,Company 0246,Technology,Mid-Market,United States,30,53394,2020-07-15,Active
+247,Company 0247,Healthcare,Mid-Market,Canada,45,32098,2022-12-11,Active
+248,Company 0248,Technology,SMB,United States,15,8321,2022-06-28,Active
+249,Company 0249,Education,SMB,United States,30,19462,2022-08-28,Suspended
+250,Company 0250,Manufacturing,SMB,United States,30,12782,2022-08-07,Active
+251,Company 0251,Professional Services,Mid-Market,United States,60,41090,2020-02-27,Active
+252,Company 0252,Education,Mid-Market,United States,60,67200,2022-07-17,Active
+253,Company 0253,Professional Services,SMB,United States,30,20111,2024-09-07,Active
+254,Company 0254,Healthcare,SMB,United Kingdom,30,10148,2022-03-08,Active
+255,Company 0255,Finance,SMB,United States,30,21536,2021-05-20,Active
+256,Company 0256,Education,Mid-Market,United States,60,94563,2024-12-22,Active
+257,Company 0257,Healthcare,Mid-Market,Canada,30,69805,2020-06-29,Inactive
+258,Company 0258,Technology,SMB,Canada,15,18379,2022-06-07,Active
+259,Company 0259,Manufacturing,SMB,United States,30,6051,2022-07-25,Active
+260,Company 0260,Education,SMB,United States,30,23911,2022-05-23,Active
+261,Company 0261,Professional Services,SMB,Australia,30,12850,2024-08-10,Active
+262,Company 0262,Professional Services,Mid-Market,United States,30,94293,2022-02-09,Active
+263,Company 0263,Technology,SMB,Canada,30,16580,2024-11-13,Active
+264,Company 0264,Education,SMB,United Kingdom,30,5092,2020-05-02,Suspended
+265,Company 0265,Education,Enterprise,Canada,60,115416,2023-09-02,Active
+266,Company 0266,Manufacturing,SMB,United States,30,18609,2022-12-19,Active
+267,Company 0267,Education,SMB,United States,30,16253,2021-03-15,Active
+268,Company 0268,Education,SMB,United States,15,5530,2021-02-20,Active
+269,Company 0269,Retail,SMB,United States,15,19869,2023-08-07,Active
+270,Company 0270,Technology,SMB,Australia,15,22043,2023-03-10,Active
+271,Company 0271,Retail,SMB,United States,15,14928,2023-01-21,Inactive
+272,Company 0272,Healthcare,SMB,United States,15,14315,2020-04-02,Active
+273,Company 0273,Technology,SMB,United States,15,5109,2022-12-28,Suspended
+274,Company 0274,Technology,SMB,Australia,30,20733,2024-11-27,Active
+275,Company 0275,Manufacturing,Mid-Market,United States,60,49804,2020-02-01,Active
+276,Company 0276,Retail,SMB,United States,30,22576,2022-05-06,Active
+277,Company 0277,Retail,SMB,United States,30,12461,2022-06-22,Inactive
+278,Company 0278,Education,SMB,United States,30,16302,2024-06-26,Active
+279,Company 0279,Retail,Mid-Market,United States,30,45275,2021-05-31,Active
+280,Company 0280,Manufacturing,Mid-Market,United States,60,37044,2022-05-18,Active
+281,Company 0281,Technology,SMB,United States,15,20498,2023-08-03,Active
+282,Company 0282,Education,SMB,United States,15,14932,2020-04-20,Active
+283,Company 0283,Retail,SMB,United States,15,15730,2024-01-03,Active
+284,Company 0284,Healthcare,SMB,United States,15,24309,2024-02-11,Inactive
+285,Company 0285,Education,SMB,United States,15,24272,2023-08-07,Active
+286,Company 0286,Education,SMB,United States,30,22113,2023-03-30,Active
+287,Company 0287,Technology,SMB,United States,30,8752,2023-09-27,Active
+288,Company 0288,Healthcare,SMB,United States,30,16886,2023-11-29,Active
+289,Company 0289,Technology,SMB,United States,30,22563,2024-07-08,Active
+290,Company 0290,Healthcare,SMB,United States,30,12489,2022-02-21,Active
+291,Company 0291,Technology,Mid-Market,United States,30,32583,2022-04-13,Active
+292,Company 0292,Manufacturing,SMB,United States,15,21220,2023-03-11,Active
+293,Company 0293,Retail,Enterprise,United Kingdom,60,292705,2020-12-18,Active
+294,Company 0294,Professional Services,SMB,United States,15,16288,2024-04-13,Active
+295,Company 0295,Education,Mid-Market,United States,45,98661,2023-11-08,Active
+296,Company 0296,Manufacturing,Enterprise,United States,90,342885,2023-02-26,Active
+297,Company 0297,Retail,Enterprise,United States,90,269992,2021-07-05,Active
+298,Company 0298,Technology,Mid-Market,United States,60,52749,2021-09-27,Active
+299,Company 0299,Technology,Mid-Market,Canada,30,56321,2022-03-05,Inactive
+300,Company 0300,Manufacturing,Mid-Market,Canada,30,33880,2023-04-25,Active
