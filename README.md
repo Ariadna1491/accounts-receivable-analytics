@@ -58,6 +58,23 @@ reporting and business intelligence.
 - Generate actionable business insights.
 - Automate financial reporting and reconciliation.
 
+## Business Impact & Operational Efficiency
+
+Which customers should the collections team contact first? The aging report and customer risk scores help analysts prioritize overdue accounts. Automated balance checks let them focus on discrepancies before contacting customers. In the synthetic dataset, SQL and Python agreed on the outstanding balance of $7,496,567.01.
+
+### Illustrative weekly time savings
+
+These are hypothetical staffing assumptions, not measured results. Both workflows start with available source data and end with a reviewed report.
+
+| Task | Manual | Using the project | Time saved |
+|---|---:|---:|---:|
+| Prepare and review the aging report | 120 min | 10 min | 110 min |
+| Reconcile outstanding balances | 90 min | 15 min | 75 min |
+
+Across 52 weekly cycles, 185 minutes per cycle would free up **160 hours and 20 minutes per year** for activities such as resolving disputes and following up on payment promises.
+
+To test this estimate, time both workflows on the same data across several cycles, including refreshes, corrections and review. Compare output accuracy and deduct setup and maintenance time before reporting net savings.
+
 ## Dataset Overview
 
 All datasets were generated using Python, Pandas and
